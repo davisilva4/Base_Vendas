@@ -1,6 +1,6 @@
 # 📊 Projeto de Modelagem de Dados (Exercício Prático)
 
-![Visão Geral do Dashboard](dashboard/images/dashboard_overview.png)
+![Visão Geral do Dashboard](dashboards/images/dashboard_overview.png)
 
 ## 🎯 Objetivo
 
