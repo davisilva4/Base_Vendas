@@ -1,0 +1,295 @@
+,nome_da_loja,país,continente,quantidade_colaboradores,tipo,gerente_loja,id
+0,Loja Miami No.1,Estados Unidos,América do Norte,17,Física,Adrielle,1
+1,Loja Oswego,Estados Unidos,América do Norte,22,Física,Fillipe,2
+2,Loja Catalog,Estados Unidos,América do Norte,120,Física,Adriano,3
+3,Loja North America Online,Estados Unidos,América do Norte,325,Online,Jéssica,4
+4,Loja Edinburgh,Reino Unido,Europa,25,Física,Larissa,5
+5,Loja Europe Reseller,França,Europa,12,Física,Thaís,6
+6,Loja Europe Online,Alemanha,Europa,7,Online,Lorena,7
+7,Loja North America Reseller,Estados Unidos,América do Norte,15,Física,Marianna,8
+8,Loja Hong Kong No.1,China,Ásia,35,Física,Hanna,9
+9,Loja Canberra,Austrália,Oceania,28,Física,Adelino,10
+10,Loja Fort Lauderdale,Estados Unidos,América do Norte,25,Física,Rodrigo,11
+11,Loja Litchfield County,Estados Unidos,América do Norte,25,Física,Lucas,12
+12,Loja Old Saybrook,Estados Unidos,América do Norte,47,Física,Rafael,13
+13,Loja Houston No.3,Estados Unidos,América do Norte,22,Física,Gil,14
+14,Loja Greenville,Estados Unidos,América do Norte,33,Física,Victor,15
+15,Loja Atlantic City,Estados Unidos,América do Norte,26,Física,Livia,16
+16,Loja Haverhill,Estados Unidos,América do Norte,19,Física,Andre,17
+17,Loja Vineland,Estados Unidos,América do Norte,22,Física,Bruna,18
+18,Loja Waukesha No.1,Estados Unidos,América do Norte,19,Física,Lorena,19
+19,Loja North Harford,Estados Unidos,América do Norte,47,Física,Lucas,20
+20,Loja Bangor,Estados Unidos,América do Norte,33,Física,Rafael,21
+21,Loja Lafayette,Estados Unidos,América do Norte,19,Física,Juliana,22
+22,Loja Lewisville,Estados Unidos,América do Norte,33,Física,Mylena,23
+23,Loja Veradale,Estados Unidos,América do Norte,26,Física,Aline,24
+24,Loja Back River,Estados Unidos,América do Norte,33,Física,Andre,25
+25,Loja Burlington,Estados Unidos,América do Norte,47,Física,João,26
+26,Loja Yakima,Estados Unidos,América do Norte,47,Física,Mariana,27
+27,Loja Queen Anne's County,Estados Unidos,América do Norte,26,Física,Carolina,28
+28,Loja Miami No.2,Estados Unidos,América do Norte,25,Física,Luiz,29
+29,Loja Howard,Estados Unidos,América do Norte,25,Física,João,30
+30,Loja Edgerton,Estados Unidos,América do Norte,25,Física,Aline,31
+31,Loja Albany,Estados Unidos,América do Norte,47,Física,João,32
+32,Loja Parker,Estados Unidos,América do Norte,26,Física,Vitor,33
+33,Loja Thornton,Estados Unidos,América do Norte,22,Física,João,34
+34,Loja East Troy,Estados Unidos,América do Norte,22,Física,Andre,35
+35,Loja Milliken,Estados Unidos,América do Norte,25,Física,José,36
+36,Loja Lakeland,Estados Unidos,América do Norte,17,Física,Felipe,37
+37,Loja Milwaukee No.2,Estados Unidos,América do Norte,25,Física,João,38
+38,Loja Beaumont No.1,Estados Unidos,América do Norte,22,Física,Carolina,39
+39,Loja Annapolis,Estados Unidos,América do Norte,22,Física,Isabella,40
+40,Loja Cambridge,Reino Unido,Europa,26,Física,Eduardo,41
+41,Loja Oshkosh,Estados Unidos,América do Norte,22,Física,Jessica,42
+42,Loja New London,Estados Unidos,América do Norte,26,Física,Douglas,43
+43,Loja South Portland,Estados Unidos,América do Norte,25,Física,Bruna,44
+44,Loja Berthoud,Estados Unidos,América do Norte,26,Física,Victor,45
+45,Loja Greeley No.2,Estados Unidos,América do Norte,17,Física,Mylena,46
+46,Loja Sheboygan,Estados Unidos,América do Norte,19,Física,Rodrigo,47
+47,Loja New York No.2,Estados Unidos,América do Norte,25,Física,Flávio,48
+48,Loja Toronto No.1,Canadá,América do Norte,95,Física,João,49
+49,Loja Leominster,Estados Unidos,América do Norte,47,Física,Flávio,50
+50,Loja Menasha,Estados Unidos,América do Norte,47,Física,João,51
+51,Loja Islamabad No.1,Paquistão,Ásia,71,Física,Audir,52
+52,Loja Thimphu No.2,Butão,Ásia,95,Física,Fernanda,53
+53,Loja Mumbai,Índia,Ásia,35,Física,Maria,54
+54,Loja Damascus No.1,Síria,Ásia,35,Física,João,55
+55,Loja Shanghai No.2,China,Ásia,95,Física,Raissa,56
+56,Loja Bishkek,Quirguistão,Ásia,50,Física,Raissa,57
+57,Loja New Delhi,Índia,Ásia,29,Física,Marcelo,58
+58,Loja Sapporo,Japão,Ásia,50,Física,Tomas,59
+59,Loja Bangkok No.2,Tailândia,Ásia,95,Física,Poline,60
+60,Loja Urumqi,China,Ásia,50,Física,Eduardo,61
+61,Loja Yokohama,Japão,Ásia,77,Física,Felipe,62
+62,Loja Moscow No.2,Rússia,Europa,95,Física,Pedro,63
+63,Loja Asia Online,China,Ásia,8,Online,Renan,64
+64,Loja Asia Reseller,China,Ásia,17,Física,Rodrigo,65
+65,Loja Hofheim,Alemanha,Europa,25,Física,Isabelle,66
+66,Loja Stockport,Reino Unido,Europa,34,Física,Frederico,67
+67,Loja Lyon,França,Europa,15,Física,Aline,68
+68,Loja Milan,Itália,Europa,23,Física,Luca,69
+69,Loja Amsterdam,Holanda,Europa,26,Física,Giuseppe,70
+70,Loja Dusseldorf,Alemanha,Europa,24,Física,Lucas,71
+71,Loja Leeds,Reino Unido,Europa,25,Física,Aline,72
+72,Loja koln No.2,Alemanha,Europa,25,Física,Giuseppe,73
+73,Loja Giebelstadt,Alemanha,Europa,15,Física,Felipe,74
+74,Loja koln No.1,Alemanha,Europa,35,Física,Patrick,75
+75,Loja Naples,Estados Unidos,América do Norte,13,Física,Guilherme,76
+76,Loja Tehran No.1,Irã,Ásia,35,Física,Marina,77
+77,Loja Milwaukee No.3,Estados Unidos,América do Norte,26,Física,Jessica,78
+78,Loja Houston No.2,Estados Unidos,América do Norte,47,Física,Eduardo,79
+79,Loja Buffalo,Estados Unidos,América do Norte,19,Física,Roberto,80
+80,Loja New Brunswick,Estados Unidos,América do Norte,17,Física,Hanna,81
+81,Loja Plattsburgh,Estados Unidos,América do Norte,33,Física,João,82
+82,Loja Clifton,Estados Unidos,América do Norte,26,Física,Marina,83
+83,Loja Oregon,Estados Unidos,América do Norte,22,Física,Roberta,84
+84,Loja Midland,Estados Unidos,América do Norte,25,Física,Roberta,85
+85,Loja Sebring,Estados Unidos,América do Norte,22,Física,Carolina,86
+86,Loja Loveland,Estados Unidos,América do Norte,26,Física,Cícero,87
+87,Loja Parkville,Estados Unidos,América do Norte,19,Física,Raissa,88
+88,Loja Baytown,Estados Unidos,América do Norte,26,Física,Matheus,89
+89,Loja Islamabad No.2,Paquistão,Ásia,95,Física,Renan,90
+90,Loja Shanghai No.1,China,Ásia,95,Física,Vitor,91
+91,Loja Madrid,Espanha,Europa,35,Física,Rafael,92
+92,Loja La Porte,Estados Unidos,América do Norte,26,Física,Fillipe,93
+93,Loja Denver No.3,Estados Unidos,América do Norte,33,Física,Amanda,94
+94,Loja Passaic,Estados Unidos,América do Norte,33,Física,Bárbara,95
+95,Loja Port Washington,Estados Unidos,América do Norte,26,Física,Alberto,96
+96,Loja Landstuhl,Alemanha,Europa,21,Física,Gabriel,97
+97,Loja Paris,França,Europa,12,Física,Adriano,98
+98,Loja Tampa,Estados Unidos,América do Norte,26,Física,Fernanda,99
+99,Loja West Yorkshire,Reino Unido,Europa,90,Física,Aline,100
+100,Loja Copenhagen,Dinamarca,Europa,25,Física,Rafael,101
+101,Loja Sydney No.1,Austrália,Oceania,20,Física,Adelino,102
+102,Loja Morristown,Estados Unidos,América do Norte,47,Física,Marina,103
+103,Loja Yerevan,Armênia,Ásia,15,Física,Marianna,104
+104,Loja Ramstein,Alemanha,Europa,15,Física,Frederico,105
+105,Loja Busan,Coreia do Sul,Ásia,50,Física,Hanna,106
+106,Loja Singapore,Singapura,Ásia,27,Física,Jéssica,107
+107,Loja Montclair,Estados Unidos,América do Norte,19,Física,Patrick,108
+108,Loja Seattle No.1,Estados Unidos,América do Norte,17,Física,João,109
+109,Loja Attleboro,Estados Unidos,América do Norte,19,Física,Larissa,110
+110,Loja Elmira,Estados Unidos,América do Norte,26,Física,Gustavo,111
+111,Loja Cape Canaveral,Estados Unidos,América do Norte,33,Física,Fernanda,112
+112,Loja Winchester,Estados Unidos,América do Norte,33,Física,Lucas,113
+113,Loja Calgary,Canadá,América do Norte,95,Física,Rodrigo,114
+114,Loja Redmond,Estados Unidos,América do Norte,33,Física,Felipe,115
+115,Loja Lynn,Estados Unidos,América do Norte,33,Física,Aline,116
+116,Loja Norfolk,Estados Unidos,América do Norte,26,Física,Isabella,117
+117,Loja Roanoke,Estados Unidos,América do Norte,17,Física,Higor,118
+118,Loja Martinsville,Estados Unidos,América do Norte,19,Física,Roberto,119
+119,Loja Trenton No.1,Estados Unidos,América do Norte,33,Física,Renan,120
+120,Loja Provincetown,Estados Unidos,América do Norte,26,Física,José,121
+121,Loja Austin,Estados Unidos,América do Norte,25,Física,Victor,122
+122,Loja Key West,Estados Unidos,América do Norte,19,Física,Luana,123
+123,Loja Orono,Estados Unidos,América do Norte,25,Física,Roberta,124
+124,Loja Germantown,Estados Unidos,América do Norte,25,Física,Marcelo,125
+125,Loja Tallahassee No.1,Estados Unidos,América do Norte,19,Física,Rafael,126
+126,Loja Englewood,Estados Unidos,América do Norte,33,Física,Mylena,127
+127,Loja Grand Junction,Estados Unidos,América do Norte,17,Física,Átila,128
+128,Loja New York No.1,Estados Unidos,América do Norte,22,Física,Leonardo,129
+129,Loja Boulder,Estados Unidos,América do Norte,47,Física,Jéssica,130
+130,Loja New Bedford,Estados Unidos,América do Norte,26,Física,Pedro,131
+131,Loja Desoto,Estados Unidos,América do Norte,26,Física,Audir,132
+132,Loja Brooklyn,Estados Unidos,América do Norte,47,Física,Leonardo,133
+133,Loja Charleston,Estados Unidos,América do Norte,47,Física,Leandro,134
+134,Loja Cape May,Estados Unidos,América do Norte,22,Física,Átila,135
+135,Loja Ottawa No.2,Canadá,América do Norte,95,Física,Renan,136
+136,Loja Shreveport,Estados Unidos,América do Norte,19,Física,Juliana,137
+137,Loja Toronto No.3,Canadá,América do Norte,95,Física,Bruno,138
+138,Loja Fall City,Estados Unidos,América do Norte,47,Física,Andre,139
+139,Loja Arlington,Estados Unidos,América do Norte,25,Física,Livia,140
+140,Loja Bar Harbor,Estados Unidos,América do Norte,47,Física,Matheus,141
+141,Loja Lewiston,Estados Unidos,América do Norte,17,Física,Maria,142
+142,Loja Ridgely,Estados Unidos,América do Norte,25,Física,Roberta,143
+143,Loja Worcester No.1,Estados Unidos,América do Norte,25,Física,Adrielle,144
+144,Loja Longview,Estados Unidos,América do Norte,47,Física,Andre,145
+145,Loja Hartford,Estados Unidos,América do Norte,26,Física,Bruna,146
+146,Loja Denver No.1,Estados Unidos,América do Norte,26,Física,Lucas,147
+147,Loja Virginia Beach,Estados Unidos,América do Norte,19,Física,Luana,148
+148,Loja Newark No.2,Estados Unidos,América do Norte,17,Física,Amanda,149
+149,Loja Holyoke,Estados Unidos,América do Norte,22,Física,Raissa,150
+150,Loja Toronto No.2,Canadá,América do Norte,95,Física,Isabella,151
+151,Loja Orlando,Estados Unidos,América do Norte,25,Física,Aline,152
+152,Loja Hackensack,Estados Unidos,América do Norte,25,Física,Lucas,153
+153,Loja Spring,Estados Unidos,América do Norte,17,Física,Stefan,154
+154,Loja Lowell,Estados Unidos,América do Norte,33,Física,Matheus,155
+155,Loja Jacksonville,Estados Unidos,América do Norte,26,Física,Matheus,156
+156,Loja Texas City,Estados Unidos,América do Norte,33,Física,Luana,157
+157,Loja Sunnyside,Estados Unidos,América do Norte,17,Física,Thomaz,158
+158,Loja Milwaukee No.1,Estados Unidos,América do Norte,25,Física,Jessica,159
+159,Loja Denver No.2,Estados Unidos,América do Norte,19,Física,Paulo,160
+160,Loja Stoughton,Estados Unidos,América do Norte,17,Física,Higor,161
+161,Loja Poestenkill,Estados Unidos,América do Norte,19,Física,Patrick,162
+162,Loja Fond du Lac,Estados Unidos,América do Norte,17,Física,Gil,163
+163,Loja Plano,Estados Unidos,América do Norte,17,Física,João,164
+164,Loja Bellevue,Estados Unidos,América do Norte,19,Física,Raissa,165
+165,Loja Madison,Estados Unidos,América do Norte,47,Física,Adelino,166
+166,Loja Orange,Estados Unidos,América do Norte,17,Física,Bárbara,167
+167,Loja Granger,Estados Unidos,América do Norte,22,Física,Vinicius,168
+168,Loja Queens,Estados Unidos,América do Norte,25,Física,Isabelle,169
+169,Loja Seattle No.2,Estados Unidos,América do Norte,25,Física,Fernanda,170
+170,Loja Nantucket,Estados Unidos,América do Norte,19,Física,Andre,171
+171,Loja Worcester No.2,Estados Unidos,América do Norte,25,Física,Isabella,172
+172,Loja Georgetown,Estados Unidos,América do Norte,22,Física,João,173
+173,Loja Richardson,Estados Unidos,América do Norte,19,Física,Luiz,174
+174,Loja Hoboken,Estados Unidos,América do Norte,33,Física,Luana,175
+175,Loja East Orange,Estados Unidos,América do Norte,19,Física,Daniela,176
+176,Loja Appleton,Estados Unidos,América do Norte,33,Física,Hanna,177
+177,Loja Fort Collins,Estados Unidos,América do Norte,22,Física,João,178
+178,Loja Grand Prairie,Estados Unidos,América do Norte,25,Física,Gil,179
+179,Loja Castle Rock,Estados Unidos,América do Norte,33,Física,Vitor,180
+180,Loja Westminster,Canadá,América do Norte,22,Física,Lucas,181
+181,Loja Greeley No.1,Estados Unidos,América do Norte,25,Física,Lucas,182
+182,Loja Minden,Estados Unidos,América do Norte,26,Física,Carolina,183
+183,Loja Rochester No.2,Estados Unidos,América do Norte,25,Física,Marcelo,184
+184,Loja Spokane,Estados Unidos,América do Norte,25,Física,Carolina,185
+185,Loja Quincy,Estados Unidos,América do Norte,17,Física,Leonardo,186
+186,Loja Racine No.1,Estados Unidos,América do Norte,33,Física,Aline,187
+187,Loja Bayonne,Estados Unidos,América do Norte,47,Física,Matheus,188
+188,Loja Ottawa No.1,Canadá,América do Norte,95,Física,Pedro,189
+189,Loja Rochester No.1,Estados Unidos,América do Norte,17,Física,Gabriel,190
+190,Loja Cle Elum,Estados Unidos,América do Norte,26,Física,Livia,191
+191,Loja Round Rock,Estados Unidos,América do Norte,33,Física,Pedro,192
+192,Loja Cedar Park,Estados Unidos,América do Norte,19,Física,Gabriel,193
+193,Loja Marshall,Estados Unidos,América do Norte,33,Física,Bárbara,194
+194,Loja Russellville,Estados Unidos,América do Norte,25,Física,Jéssica,195
+195,Loja Houston No.4,Estados Unidos,América do Norte,17,Física,Carla,196
+196,Loja Cheney,Estados Unidos,América do Norte,19,Física,Gabriel,197
+197,Loja Green Bay,Estados Unidos,América do Norte,19,Física,Giuseppe,198
+198,Loja Montreal No.1,Canadá,América do Norte,95,Física,Audir,199
+199,Loja Somerville,Estados Unidos,América do Norte,26,Física,Fernanda,200
+200,Loja Fort Atkinson,Estados Unidos,América do Norte,26,Física,Fernanda,201
+201,Loja Houston No.1,Estados Unidos,América do Norte,33,Física,Marcelo,202
+202,Loja Everett,Estados Unidos,América do Norte,17,Física,Luiz,203
+203,Loja Trenton No.2,Estados Unidos,América do Norte,47,Física,João,204
+204,Loja Waterbury,Estados Unidos,América do Norte,33,Física,Isabella,205
+205,Loja Northampton,Estados Unidos,América do Norte,47,Física,Pedro,206
+206,Loja Hillsboro,Estados Unidos,América do Norte,17,Física,Patrick,207
+207,Loja Sedalia,Estados Unidos,América do Norte,47,Física,Caroline,208
+208,Loja Charlottesville,Estados Unidos,América do Norte,25,Física,Fernanda,209
+209,Loja Wheat Ridge,Estados Unidos,América do Norte,47,Física,Audir,210
+210,Loja Ithaca,Estados Unidos,América do Norte,17,Física,Roberto,211
+211,Loja Wapato,Estados Unidos,América do Norte,25,Física,Mariana,212
+212,Loja Pittsfield,Estados Unidos,América do Norte,17,Física,Lorena,213
+213,Loja Manitowoc,Estados Unidos,América do Norte,33,Física,Fernanda,214
+214,Loja New Haven,Estados Unidos,América do Norte,17,Física,Gustavo,215
+215,Loja Littleton,Estados Unidos,América do Norte,17,Física,Patrick,216
+216,Loja Damascus No.2,Síria,Ásia,95,Física,Carolina,217
+217,Loja Tokyo No.2,Japão,Ásia,68,Física,Victor,218
+218,Loja Osaka No.1,Japão,Ásia,80,Física,Carolina,219
+219,Loja Sydney No.2,Austrália,Oceania,95,Física,Leonardo,220
+220,Loja Tokyo No.1,Japão,Ásia,68,Física,Amanda,221
+221,Loja Tehran No.2,Irã,Ásia,95,Física,Caio,222
+222,Loja Hong Kong No.2,China,Ásia,95,Física,Alberto,223
+223,Loja Ashgabat No.1,Turcomenistão,Ásia,68,Física,Roberto,224
+224,Loja Ashgabat No.2,Turcomenistão,Ásia,95,Física,Rodrigo,225
+225,Loja Osaka No.2,Japão,Ásia,95,Física,Gabriel,226
+226,Loja Kolkata,Índia,Ásia,35,Física,André,227
+227,Loja Glasgow,Reino Unido,Europa,26,Física,André,228
+228,Loja Roma,Itália,Europa,43,Física,Leandro,229
+229,Loja Baumholder,Alemanha,Europa,28,Física,Fillipe,230
+230,Loja Ljubljana,Eslovênia,Europa,36,Física,João,231
+231,Loja Dublin,Irlanda,Europa,55,Física,Jessica,232
+232,Loja Torino,Itália,Europa,24,Física,Bárbara,233
+233,Loja Strasbourg,França,Europa,10,Física,Livia,234
+234,Loja Munich,Alemanha,Europa,18,Física,Jessica,235
+235,Loja Knotty Ash,Reino Unido,Europa,24,Física,Aline,236
+236,Loja Athens,Grécia,Europa,15,Física,Zilma,237
+237,Loja Nizhny Novgorod,Rússia,Europa,95,Física,Fernanda,238
+238,Loja Saint Petersburg,Rússia,Europa,95,Física,Lucas,239
+239,Loja Moscow No.1,Rússia,Europa,65,Física,Hanna,240
+240,Loja obamberg,Alemanha,Europa,29,Física,Stefan,241
+241,Loja Toulouse,França,Europa,23,Física,Fernanda,242
+242,Loja Nice,França,Europa,32,Física,Eduardo,243
+243,Loja Berne,Suíça,Europa,53,Física,Bruna,244
+244,Loja Lisbon,Portugal,Europa,95,Física,Victor,245
+245,Loja Liverpool,Reino Unido,Europa,64,Física,Jéssica,246
+246,Loja Carlisle,Reino Unido,Europa,23,Física,Débora,247
+247,Loja Baltimore,Estados Unidos,América do Norte,17,Física,Luiz,248
+248,Loja Warsaw,Polônia,Europa,15,Física,Jéssica,249
+249,Loja Jersey City,Estados Unidos,América do Norte,25,Física,Lucas,250
+250,Loja Kennebunkport,Estados Unidos,América do Norte,22,Física,Carla,251
+251,Loja Alexandria,Estados Unidos,América do Norte,22,Física,Larissa,252
+252,Loja Vancouver No.1,Canadá,América do Norte,95,Física,Lucas,253
+253,Loja Fredericksburg,Estados Unidos,América do Norte,26,Física,Thayná,254
+254,Loja Beaumont No.2,Estados Unidos,América do Norte,25,Física,Bárbara,255
+255,Loja Renton,Estados Unidos,América do Norte,22,Física,Victoria,256
+256,Loja Darien,Estados Unidos,América do Norte,22,Física,Bruna,257
+257,Loja Tallahassee No.2,Estados Unidos,América do Norte,33,Física,Daniela,258
+258,Loja Pasadena,Estados Unidos,América do Norte,47,Física,Isabelle,259
+259,Loja Humble,Estados Unidos,América do Norte,22,Física,Marcos,260
+260,Loja Boston,Estados Unidos,América do Norte,17,Física,Carolina,261
+261,Loja Waukesha No.2,Estados Unidos,América do Norte,17,Física,Poline,262
+262,Loja Hingham,Estados Unidos,América do Norte,22,Física,João,263
+263,Loja Newark No.1,Estados Unidos,América do Norte,22,Física,Rafael,264
+264,Loja Nantes,França,Europa,11,Física,Hanna,265
+265,Loja Bucharest,Romênia,Europa,25,Física,Átila,266
+266,Loja Cheshire,Reino Unido,Europa,23,Física,Fernanda,267
+267,Loja Valletta,Malta,Europa,42,Física,Michelle,268
+268,Loja Fort Worth,Estados Unidos,América do Norte,22,Física,Lucas,269
+269,Loja Bridgeport,Estados Unidos,América do Norte,19,Física,Isabelle,270
+270,Loja Montreal No.2,Canadá,América do Norte,95,Física,Jessica,271
+271,Loja York,Reino Unido,Europa,78,Física,Fernanda,272
+272,Loja Toppenish,Estados Unidos,América do Norte,25,Física,Adrielle,273
+273,Loja Anchorage,Estados Unidos,América do Norte,47,Física,Bruno,274
+274,Loja Bacliff,Estados Unidos,América do Norte,19,Física,Daniela,275
+275,Loja Falmouth,Estados Unidos,América do Norte,25,Física,Brenda,276
+276,Loja Framingham,Estados Unidos,América do Norte,25,Física,Átila,277
+277,Loja Snoqualmie,Estados Unidos,América do Norte,33,Física,Bruna,278
+278,Loja Syracuse,Estados Unidos,América do Norte,26,Física,Rodrigo,279
+279,Loja North Bend,Estados Unidos,América do Norte,19,Física,Carolina,280
+280,Loja Aurora,Estados Unidos,América do Norte,25,Física,João,281
+281,Loja New Castle,Estados Unidos,América do Norte,25,Física,Vinicius,282
+282,Loja Denton,Estados Unidos,América do Norte,47,Física,Bruno,283
+283,Loja San Antonio,Estados Unidos,América do Norte,26,Física,Bruno,284
+284,Loja Jakarta,Indonésia,Ásia,95,Física,Átila,285
+285,Loja Stockholm,Suécia,Europa,33,Física,Victoria,286
+286,Loja Firenze,Itália,Europa,45,Física,Luiz,287
+287,Loja Lancashire,Reino Unido,Europa,36,Física,Gabriel,288
+288,Loja London,Reino Unido,Europa,17,Física,Luca,289
+289,Loja Vancouver No.2,Canadá,América do Norte,95,Física,Leonardo,290
+290,Loja Baildon,Reino Unido,Europa,32,Física,Gabriel,291
+291,Loja Kennewick,Estados Unidos,América do Norte,26,Física,Rodrigo,292
+292,Loja Manchester,Reino Unido,Europa,11,Física,Luana,293
+293,Loja Rio de Janeiro,Brasil,América do Sul,20,Física,João,294

@@ -1,0 +1,1810 @@
+,data_devolução,qtd_devolvida,motivo_devolução,loja_id,produto_id,data_id
+0,2020-01-18,1,Produto com defeito,6,2.0,18
+1,2020-01-18,1,Produto com defeito,7,5.0,18
+2,2020-01-21,1,Produto com defeito,33,17.0,21
+3,2020-01-22,1,Não informado,7,13.0,22
+4,2020-02-02,1,Produto com defeito,6,2.0,33
+5,2020-02-15,1,Produto com defeito,170,2.0,46
+6,2020-02-19,1,Produto com defeito,8,13.0,50
+7,2020-02-24,1,Arrependimento,4,6.0,55
+8,2020-03-08,1,Produto com defeito,215,3.0,67
+9,2020-03-13,1,Produto com defeito,64,3.0,72
+10,2020-03-14,1,Produto com defeito,256,17.0,73
+11,2020-03-15,1,Produto com defeito,178,24.0,74
+12,2020-03-22,1,Produto com defeito,232,13.0,81
+13,2020-03-26,1,Produto com defeito,45,2.0,85
+14,2020-03-28,1,Arrependimento,64,2.0,87
+15,2020-03-28,1,Produto com defeito,44,6.0,87
+16,2020-03-29,1,Produto com defeito,192,13.0,88
+17,2020-04-01,1,Produto com defeito,250,13.0,91
+18,2020-04-07,1,Produto com defeito,180,13.0,97
+19,2020-04-07,1,Produto com defeito,173,9.0,97
+20,2020-04-09,1,Produto com defeito,64,13.0,99
+21,2020-04-10,1,Produto com defeito,55,11.0,100
+22,2020-04-15,1,Arrependimento,7,2.0,105
+23,2020-04-16,1,Não informado,4,16.0,106
+24,2020-04-20,1,Produto com defeito,7,5.0,110
+25,2020-04-21,1,Produto com defeito,280,2.0,111
+26,2020-04-25,1,Produto com defeito,40,14.0,115
+27,2020-04-27,1,Produto com defeito,90,6.0,117
+28,2020-04-29,1,Arrependimento,4,5.0,119
+29,2020-04-29,1,Produto com defeito,153,12.0,119
+30,2020-04-30,1,Produto com defeito,52,22.0,120
+31,2020-05-01,1,Produto com defeito,219,2.0,121
+32,2020-05-06,1,Produto com defeito,3,14.0,126
+33,2020-05-07,1,Produto com defeito,6,9.0,127
+34,2020-05-13,1,Produto com defeito,3,5.0,133
+35,2020-05-14,1,Produto com defeito,89,8.0,134
+36,2020-05-16,1,Produto com defeito,236,8.0,136
+37,2020-05-16,1,Arrependimento,7,8.0,136
+38,2020-05-22,1,Produto com defeito,126,6.0,142
+39,2020-05-24,1,Produto com defeito,30,23.0,144
+40,2020-05-30,1,Produto com defeito,222,8.0,150
+41,2020-05-30,1,Produto com defeito,114,6.0,150
+42,2020-06-05,1,Produto com defeito,65,8.0,156
+43,2020-06-07,1,Produto com defeito,124,15.0,158
+44,2020-06-20,1,Não informado,64,20.0,171
+45,2020-06-24,1,Arrependimento,64,21.0,175
+46,2020-07-03,1,Não informado,4,27.0,184
+47,2020-07-11,1,Produto com defeito,106,40.0,192
+48,2020-07-22,1,Produto com defeito,66,34.0,203
+49,2020-08-14,1,Produto com defeito,274,32.0,226
+50,2020-08-15,1,Produto com defeito,240,32.0,227
+51,2020-08-15,1,Produto com defeito,255,18.0,227
+52,2020-08-26,1,Produto com defeito,65,40.0,238
+53,2020-08-28,1,Produto com defeito,64,36.0,240
+54,2020-08-31,1,Produto com defeito,48,27.0,243
+55,2020-09-03,1,Produto com defeito,33,35.0,246
+56,2020-09-10,1,Arrependimento,4,28.0,253
+57,2020-10-03,1,Produto com defeito,253,38.0,276
+58,2020-10-07,1,Produto com defeito,189,38.0,280
+59,2020-10-08,1,Produto com defeito,207,28.0,281
+60,2020-10-12,1,Produto com defeito,65,34.0,285
+61,2020-10-13,2,Produto com defeito,38,38.0,286
+62,2020-10-23,1,Produto com defeito,6,28.0,296
+63,2020-10-25,1,Produto com defeito,3,19.0,298
+64,2020-10-27,1,Produto com defeito,7,37.0,300
+65,2020-10-28,1,Produto com defeito,7,27.0,301
+66,2020-10-30,1,Produto com defeito,243,36.0,303
+67,2020-11-16,1,Produto com defeito,68,34.0,320
+68,2020-11-20,1,Arrependimento,4,41.0,324
+69,2020-11-23,1,Produto com defeito,58,11.0,327
+70,2020-11-24,1,Produto com defeito,166,22.0,328
+71,2020-11-27,1,Produto com defeito,9,21.0,331
+72,2020-12-01,1,Produto com defeito,3,42.0,335
+73,2020-12-04,1,Produto com defeito,21,14.0,338
+74,2020-12-05,1,Produto com defeito,223,44.0,339
+75,2020-12-06,1,Produto com defeito,68,41.0,340
+76,2020-12-10,1,Produto com defeito,7,19.0,344
+77,2020-12-11,1,Produto com defeito,76,39.0,345
+78,2020-12-12,1,Produto com defeito,173,32.0,346
+79,2020-12-12,1,Produto com defeito,67,29.0,346
+80,2020-12-12,1,Produto com defeito,268,34.0,346
+81,2020-12-14,1,Produto com defeito,166,32.0,348
+82,2020-12-16,1,Produto com defeito,167,32.0,350
+83,2020-12-18,1,Produto com defeito,185,38.0,352
+84,2020-12-25,1,Produto com defeito,8,44.0,359
+85,2021-01-07,1,Produto com defeito,77,29.0,372
+86,2021-01-09,1,Produto com defeito,4,27.0,374
+87,2021-01-10,1,Produto com defeito,289,33.0,375
+88,2021-01-16,1,Produto com defeito,245,26.0,381
+89,2021-01-23,1,Produto com defeito,9,1.0,388
+90,2021-01-23,1,Produto com defeito,216,28.0,388
+91,2021-01-26,1,Produto com defeito,45,22.0,391
+92,2021-01-31,1,Produto com defeito,146,41.0,396
+93,2021-02-01,1,Produto com defeito,192,28.0,397
+94,2021-02-12,1,Produto com defeito,185,22.0,408
+95,2021-02-14,1,Produto com defeito,7,33.0,410
+96,2021-02-20,1,Produto com defeito,65,18.0,416
+97,2021-02-20,1,Produto com defeito,152,32.0,416
+98,2021-02-22,1,Produto com defeito,116,35.0,418
+99,2021-02-22,1,Produto com defeito,215,29.0,418
+100,2021-02-25,1,Produto com defeito,151,36.0,421
+101,2021-03-08,1,Produto com defeito,246,38.0,432
+102,2021-03-12,1,Produto com defeito,192,25.0,436
+103,2021-03-18,1,Produto com defeito,251,36.0,442
+104,2021-03-20,1,Produto com defeito,142,41.0,444
+105,2021-03-21,1,Produto com defeito,61,22.0,445
+106,2021-03-24,1,Produto com defeito,42,22.0,448
+107,2021-03-29,1,Produto com defeito,1,39.0,453
+108,2021-03-31,1,Produto com defeito,2,37.0,455
+109,2021-04-01,1,Produto com defeito,93,27.0,456
+110,2021-04-04,1,Produto com defeito,120,40.0,459
+111,2021-04-13,1,Produto com defeito,107,29.0,468
+112,2021-04-25,1,Produto com defeito,29,21.0,480
+113,2021-04-27,1,Produto com defeito,8,27.0,482
+114,2021-05-01,1,Produto com defeito,150,23.0,486
+115,2021-05-01,1,Produto com defeito,3,38.0,486
+116,2021-05-03,1,Produto com defeito,190,36.0,488
+117,2021-05-11,1,Produto com defeito,77,38.0,496
+118,2021-05-16,1,Produto com defeito,55,28.0,501
+119,2021-05-21,1,Produto com defeito,224,26.0,506
+120,2021-05-23,1,Produto com defeito,129,18.0,508
+121,2021-05-26,1,Produto com defeito,212,41.0,511
+122,2021-05-27,1,Produto com defeito,124,11.0,512
+123,2021-05-31,1,Produto com defeito,274,35.0,516
+124,2021-06-10,1,Produto com defeito,247,42.0,526
+125,2021-06-12,1,Produto com defeito,64,33.0,528
+126,2021-06-13,1,Não informado,64,26.0,529
+127,2021-06-15,1,Produto com defeito,8,1.0,531
+128,2021-06-19,1,Produto com defeito,3,18.0,535
+129,2021-06-21,1,Produto com defeito,99,37.0,537
+130,2021-06-25,1,Produto com defeito,79,35.0,541
+131,2021-06-27,1,Produto com defeito,50,29.0,543
+132,2021-07-02,1,Produto com defeito,54,39.0,548
+133,2021-07-03,1,Produto com defeito,41,28.0,549
+134,2021-07-03,1,Produto com defeito,65,57.0,549
+135,2021-07-03,1,Produto com defeito,107,45.0,549
+136,2021-07-04,1,Produto com defeito,3,42.0,550
+137,2021-07-06,1,Produto com defeito,69,63.0,552
+138,2021-07-07,1,Produto com defeito,64,31.0,553
+139,2021-07-08,1,Produto com defeito,98,33.0,554
+140,2021-07-08,1,Produto com defeito,7,62.0,554
+141,2021-07-08,1,Produto com defeito,209,76.0,554
+142,2021-07-08,1,Produto com defeito,64,88.0,554
+143,2021-07-08,1,Produto com defeito,4,76.0,554
+144,2021-07-09,1,Produto com defeito,259,53.0,555
+145,2021-07-11,1,Arrependimento,4,57.0,557
+146,2021-07-11,1,Produto com defeito,46,60.0,557
+147,2021-07-12,1,Produto com defeito,280,62.0,558
+148,2021-07-12,1,Produto com defeito,104,44.0,558
+149,2021-07-13,1,Produto com defeito,261,38.0,559
+150,2021-07-13,1,Produto com defeito,30,26.0,559
+151,2021-07-13,1,Produto com defeito,8,66.0,559
+152,2021-07-14,1,Arrependimento,4,,560
+153,2021-07-15,1,Produto com defeito,169,49.0,561
+154,2021-07-15,1,Produto com defeito,67,62.0,561
+155,2021-07-15,1,Produto com defeito,122,116.0,561
+156,2021-07-15,1,Produto com defeito,172,49.0,561
+157,2021-07-15,1,Produto com defeito,8,94.0,561
+158,2021-07-16,1,Produto com defeito,16,72.0,562
+159,2021-07-19,1,Produto com defeito,115,65.0,565
+160,2021-07-22,1,Produto com defeito,8,57.0,568
+161,2021-07-23,1,Produto com defeito,4,32.0,569
+162,2021-07-23,1,Produto com defeito,90,64.0,569
+163,2021-07-24,1,Produto com defeito,36,57.0,570
+164,2021-07-25,1,Produto com defeito,65,65.0,571
+165,2021-07-26,1,Produto com defeito,4,88.0,572
+166,2021-07-26,1,Produto com defeito,49,63.0,572
+167,2021-07-28,1,Produto com defeito,186,32.0,574
+168,2021-07-28,1,Produto com defeito,292,66.0,574
+169,2021-07-29,1,Não informado,7,80.0,575
+170,2021-07-29,1,Produto com defeito,6,76.0,575
+171,2021-07-29,1,Produto com defeito,219,88.0,575
+172,2021-07-29,1,Produto com defeito,8,76.0,575
+173,2021-07-30,1,Produto com defeito,228,67.0,576
+174,2021-07-31,1,Produto com defeito,136,49.0,577
+175,2021-07-31,1,Produto com defeito,8,64.0,577
+176,2021-07-31,1,Produto com defeito,3,68.0,577
+177,2021-08-01,1,Produto com defeito,222,88.0,578
+178,2021-08-01,1,Produto com defeito,3,48.0,578
+179,2021-08-02,1,Produto com defeito,103,57.0,579
+180,2021-08-02,1,Produto com defeito,162,57.0,579
+181,2021-08-02,1,Produto com defeito,49,70.0,579
+182,2021-08-03,1,Não informado,7,56.0,580
+183,2021-08-03,1,Não informado,64,65.0,580
+184,2021-08-03,1,Produto com defeito,103,49.0,580
+185,2021-08-04,1,Produto com defeito,3,62.0,581
+186,2021-08-05,1,Produto com defeito,185,94.0,582
+187,2021-08-05,1,Produto com defeito,29,63.0,582
+188,2021-08-05,1,Produto com defeito,4,64.0,582
+189,2021-08-06,1,Produto com defeito,65,47.0,583
+190,2021-08-07,1,Produto com defeito,4,76.0,584
+191,2021-08-07,1,Produto com defeito,279,39.0,584
+192,2021-08-07,1,Produto com defeito,271,76.0,584
+193,2021-08-07,1,Produto com defeito,6,45.0,584
+194,2021-08-07,1,Produto com defeito,141,65.0,584
+195,2021-08-08,1,Produto com defeito,88,73.0,585
+196,2021-08-08,1,Produto com defeito,290,26.0,585
+197,2021-08-09,1,Produto com defeito,143,27.0,586
+198,2021-08-09,1,Produto com defeito,19,95.0,586
+199,2021-08-09,1,Arrependimento,7,49.0,586
+200,2021-08-10,1,Produto com defeito,180,57.0,587
+201,2021-08-10,1,Produto com defeito,189,64.0,587
+202,2021-08-11,1,Produto com defeito,117,30.0,588
+203,2021-08-11,1,Produto com defeito,10,57.0,588
+204,2021-08-11,1,Produto com defeito,6,63.0,588
+205,2021-08-12,1,Produto com defeito,8,63.0,589
+206,2021-08-12,1,Produto com defeito,96,47.0,589
+207,2021-08-12,1,Produto com defeito,8,95.0,589
+208,2021-08-12,1,Produto com defeito,140,76.0,589
+209,2021-08-12,1,Produto com defeito,227,57.0,589
+210,2021-08-12,1,Produto com defeito,85,82.0,589
+211,2021-08-12,1,Arrependimento,7,78.0,589
+212,2021-08-13,1,Produto com defeito,224,40.0,590
+213,2021-08-13,1,Produto com defeito,88,62.0,590
+214,2021-08-13,1,Produto com defeito,4,88.0,590
+215,2021-08-13,1,Produto com defeito,8,47.0,590
+216,2021-08-13,1,Produto com defeito,6,113.0,590
+217,2021-08-14,1,Produto com defeito,215,112.0,591
+218,2021-08-14,1,Produto com defeito,37,58.0,591
+219,2021-08-14,1,Produto com defeito,40,55.0,591
+220,2021-08-14,1,Produto com defeito,64,98.0,591
+221,2021-08-14,1,Produto com defeito,3,51.0,591
+222,2021-08-14,1,Produto com defeito,6,53.0,591
+223,2021-08-15,1,Produto com defeito,3,63.0,592
+224,2021-08-15,1,Produto com defeito,186,47.0,592
+225,2021-08-15,1,Produto com defeito,60,73.0,592
+226,2021-08-15,1,Troca Indisponível,124,56.0,592
+227,2021-08-15,1,Arrependimento,64,62.0,592
+228,2021-08-15,1,Produto com defeito,42,58.0,592
+229,2021-08-15,1,Produto com defeito,164,98.0,592
+230,2021-08-16,1,Produto com defeito,137,42.0,593
+231,2021-08-16,1,Não informado,4,66.0,593
+232,2021-08-16,1,Produto com defeito,4,62.0,593
+233,2021-08-17,1,Produto com defeito,65,64.0,594
+234,2021-08-17,1,Produto com defeito,92,70.0,594
+235,2021-08-17,1,Produto com defeito,247,47.0,594
+236,2021-08-18,1,Produto com defeito,3,41.0,595
+237,2021-08-18,1,Produto com defeito,7,57.0,595
+238,2021-08-18,1,Arrependimento,64,62.0,595
+239,2021-08-19,2,Produto com defeito,219,57.0,596
+240,2021-08-19,1,Produto com defeito,287,49.0,596
+241,2021-08-19,1,Produto com defeito,4,72.0,596
+242,2021-08-20,1,Produto com defeito,213,47.0,597
+243,2021-08-20,1,Produto com defeito,152,64.0,597
+244,2021-08-20,1,Troca Indisponível,11,56.0,597
+245,2021-08-20,1,Produto com defeito,173,47.0,597
+246,2021-08-20,1,Produto com defeito,221,51.0,597
+247,2021-08-21,1,Produto com defeito,82,55.0,598
+248,2021-08-21,1,Produto com defeito,7,55.0,598
+249,2021-08-22,1,Produto com defeito,3,64.0,599
+250,2021-08-23,1,Produto com defeito,3,57.0,600
+251,2021-08-23,1,Produto com defeito,74,29.0,600
+252,2021-08-24,1,Produto com defeito,175,48.0,601
+253,2021-08-24,1,Produto com defeito,3,95.0,601
+254,2021-08-24,1,Produto com defeito,6,62.0,601
+255,2021-08-24,1,Produto com defeito,121,76.0,601
+256,2021-08-24,1,Produto com defeito,8,48.0,601
+257,2021-08-24,1,Produto com defeito,242,63.0,601
+258,2021-08-24,1,Produto com defeito,171,62.0,601
+259,2021-08-24,1,Produto com defeito,213,55.0,601
+260,2021-08-24,1,Produto com defeito,212,76.0,601
+261,2021-08-24,1,Produto com defeito,65,76.0,601
+262,2021-08-25,1,Produto com defeito,6,53.0,602
+263,2021-08-25,1,Troca Indisponível,98,60.0,602
+264,2021-08-25,1,Produto com defeito,7,78.0,602
+265,2021-08-25,1,Não informado,4,88.0,602
+266,2021-08-25,1,Produto com defeito,22,47.0,602
+267,2021-08-25,1,Produto com defeito,273,49.0,602
+268,2021-08-26,1,Produto com defeito,48,119.0,603
+269,2021-08-26,1,Produto com defeito,227,29.0,603
+270,2021-08-26,1,Troca Indisponível,109,98.0,603
+271,2021-08-26,1,Produto com defeito,192,75.0,603
+272,2021-08-27,1,Produto com defeito,56,57.0,604
+273,2021-08-27,1,Produto com defeito,8,57.0,604
+274,2021-08-28,1,Produto com defeito,65,49.0,605
+275,2021-08-28,1,Produto com defeito,258,93.0,605
+276,2021-08-28,1,Produto com defeito,249,72.0,605
+277,2021-08-28,1,Produto com defeito,250,57.0,605
+278,2021-08-29,1,Produto com defeito,261,57.0,606
+279,2021-08-29,1,Produto com defeito,64,68.0,606
+280,2021-08-29,1,Produto com defeito,59,57.0,606
+281,2021-08-29,1,Arrependimento,64,47.0,606
+282,2021-08-30,1,Produto com defeito,4,57.0,607
+283,2021-08-30,2,Produto com defeito,205,76.0,607
+284,2021-08-30,1,Troca Indisponível,56,82.0,607
+285,2021-08-30,1,Produto com defeito,64,77.0,607
+286,2021-08-30,1,Produto com defeito,10,63.0,607
+287,2021-08-30,1,Produto com defeito,3,70.0,607
+288,2021-08-30,1,Produto com defeito,6,45.0,607
+289,2021-08-30,1,Não informado,64,47.0,607
+290,2021-08-30,1,Produto com defeito,3,51.0,607
+291,2021-08-31,1,Produto com defeito,106,76.0,608
+292,2021-08-31,1,Produto com defeito,8,127.0,608
+293,2021-08-31,1,Produto com defeito,73,51.0,608
+294,2021-08-31,1,Produto com defeito,248,76.0,608
+295,2021-09-01,1,Arrependimento,7,64.0,609
+296,2021-09-01,1,Produto com defeito,103,95.0,609
+297,2021-09-02,1,Produto com defeito,116,62.0,610
+298,2021-09-02,1,Produto com defeito,3,30.0,610
+299,2021-09-03,1,Produto com defeito,172,57.0,611
+300,2021-09-03,1,Arrependimento,7,58.0,611
+301,2021-09-03,1,Produto com defeito,3,75.0,611
+302,2021-09-03,1,Produto com defeito,220,92.0,611
+303,2021-09-03,1,Arrependimento,4,29.0,611
+304,2021-09-03,1,Produto com defeito,184,76.0,611
+305,2021-09-03,1,Produto com defeito,126,63.0,611
+306,2021-09-03,1,Produto com defeito,45,106.0,611
+307,2021-09-04,1,Produto com defeito,227,57.0,612
+308,2021-09-04,1,Produto com defeito,89,50.0,612
+309,2021-09-04,1,Produto com defeito,65,63.0,612
+310,2021-09-04,1,Produto com defeito,64,94.0,612
+311,2021-09-05,1,Produto com defeito,10,57.0,613
+312,2021-09-05,1,Produto com defeito,230,29.0,613
+313,2021-09-05,1,Produto com defeito,189,65.0,613
+314,2021-09-05,1,Produto com defeito,5,64.0,613
+315,2021-09-05,1,Produto com defeito,251,57.0,613
+316,2021-09-05,1,Produto com defeito,39,66.0,613
+317,2021-09-06,1,Produto com defeito,6,55.0,614
+318,2021-09-06,1,Produto com defeito,32,57.0,614
+319,2021-09-06,1,Produto com defeito,56,62.0,614
+320,2021-09-06,1,Produto com defeito,4,89.0,614
+321,2021-09-06,1,Produto com defeito,6,76.0,614
+322,2021-09-06,1,Produto com defeito,8,72.0,614
+323,2021-09-07,1,Produto com defeito,202,64.0,615
+324,2021-09-07,1,Produto com defeito,10,31.0,615
+325,2021-09-08,1,Produto com defeito,3,118.0,616
+326,2021-09-08,1,Produto com defeito,178,41.0,616
+327,2021-09-08,1,Produto com defeito,4,58.0,616
+328,2021-09-09,1,Produto com defeito,258,57.0,617
+329,2021-09-09,1,Produto com defeito,123,57.0,617
+330,2021-09-09,1,Produto com defeito,8,62.0,617
+331,2021-09-09,1,Produto com defeito,34,76.0,617
+332,2021-09-10,1,Produto com defeito,12,30.0,618
+333,2021-09-10,1,Produto com defeito,206,63.0,618
+334,2021-09-10,1,Produto com defeito,7,68.0,618
+335,2021-09-10,1,Produto com defeito,65,47.0,618
+336,2021-09-11,1,Produto com defeito,177,58.0,619
+337,2021-09-11,1,Produto com defeito,63,76.0,619
+338,2021-09-11,1,Produto com defeito,110,44.0,619
+339,2021-09-12,1,Produto com defeito,196,55.0,620
+340,2021-09-12,1,Produto com defeito,65,73.0,620
+341,2021-09-13,1,Produto com defeito,191,31.0,621
+342,2021-09-13,1,Troca Indisponível,162,124.0,621
+343,2021-09-13,1,Produto com defeito,182,57.0,621
+344,2021-09-13,1,Produto com defeito,143,57.0,621
+345,2021-09-13,1,Produto com defeito,3,62.0,621
+346,2021-09-13,1,Arrependimento,64,72.0,621
+347,2021-09-14,1,Produto com defeito,131,65.0,622
+348,2021-09-14,1,Produto com defeito,110,84.0,622
+349,2021-09-15,1,Produto com defeito,6,40.0,623
+350,2021-09-15,1,Produto com defeito,78,53.0,623
+351,2021-09-15,1,Produto com defeito,69,45.0,623
+352,2021-09-15,1,Produto com defeito,261,47.0,623
+353,2021-09-15,1,Produto com defeito,64,47.0,623
+354,2021-09-15,1,Produto com defeito,113,51.0,623
+355,2021-09-16,1,Produto com defeito,203,62.0,624
+356,2021-09-16,1,Produto com defeito,121,65.0,624
+357,2021-09-16,1,Produto com defeito,255,57.0,624
+358,2021-09-16,2,Produto com defeito,7,62.0,624
+359,2021-09-16,1,Produto com defeito,54,47.0,624
+360,2021-09-17,1,Produto com defeito,250,82.0,625
+361,2021-09-17,1,Produto com defeito,248,82.0,625
+362,2021-09-17,1,Produto com defeito,62,55.0,625
+363,2021-09-18,1,Produto com defeito,141,49.0,626
+364,2021-09-18,1,Produto com defeito,6,27.0,626
+365,2021-09-18,1,Produto com defeito,223,47.0,626
+366,2021-09-19,1,Produto com defeito,6,64.0,627
+367,2021-09-19,1,Produto com defeito,160,44.0,627
+368,2021-09-19,1,Produto com defeito,64,63.0,627
+369,2021-09-19,1,Produto com defeito,284,58.0,627
+370,2021-09-19,1,Produto com defeito,3,61.0,627
+371,2021-09-20,1,Produto com defeito,256,40.0,628
+372,2021-09-20,1,Arrependimento,4,45.0,628
+373,2021-09-20,1,Produto com defeito,113,57.0,628
+374,2021-09-20,1,Produto com defeito,90,58.0,628
+375,2021-09-21,1,Produto com defeito,13,58.0,629
+376,2021-09-21,1,Produto com defeito,77,57.0,629
+377,2021-09-21,1,Produto com defeito,57,76.0,629
+378,2021-09-21,1,Produto com defeito,7,47.0,629
+379,2021-09-22,1,Produto com defeito,65,95.0,630
+380,2021-09-23,1,Produto com defeito,160,57.0,631
+381,2021-09-23,1,Produto com defeito,164,82.0,631
+382,2021-09-23,1,Produto com defeito,91,100.0,631
+383,2021-09-23,1,Produto com defeito,22,50.0,631
+384,2021-09-23,1,Arrependimento,4,106.0,631
+385,2021-09-24,1,Troca Indisponível,95,60.0,632
+386,2021-09-24,1,Produto com defeito,65,95.0,632
+387,2021-09-24,1,Produto com defeito,39,124.0,632
+388,2021-09-24,1,Produto com defeito,107,53.0,632
+389,2021-09-25,1,Produto com defeito,264,70.0,633
+390,2021-09-25,1,Produto com defeito,52,63.0,633
+391,2021-09-26,1,Produto com defeito,6,116.0,634
+392,2021-09-26,1,Produto com defeito,267,58.0,634
+393,2021-09-26,1,Produto com defeito,64,83.0,634
+394,2021-09-26,1,Produto com defeito,264,57.0,634
+395,2021-09-26,1,Produto com defeito,20,66.0,634
+396,2021-09-26,1,Produto com defeito,65,53.0,634
+397,2021-09-26,1,Produto com defeito,3,47.0,634
+398,2021-09-26,1,Produto com defeito,209,73.0,634
+399,2021-09-26,1,Produto com defeito,3,101.0,634
+400,2021-09-26,1,Produto com defeito,8,85.0,634
+401,2021-09-27,1,Produto com defeito,45,63.0,635
+402,2021-09-27,1,Produto com defeito,221,60.0,635
+403,2021-09-28,1,Produto com defeito,59,57.0,636
+404,2021-09-28,1,Produto com defeito,219,63.0,636
+405,2021-09-28,1,Produto com defeito,116,56.0,636
+406,2021-09-28,1,Produto com defeito,62,72.0,636
+407,2021-09-29,1,Produto com defeito,282,63.0,637
+408,2021-09-29,1,Produto com defeito,188,49.0,637
+409,2021-09-30,1,Produto com defeito,3,91.0,638
+410,2021-09-30,1,Produto com defeito,64,,638
+411,2021-09-30,2,Produto com defeito,132,63.0,638
+412,2021-09-30,1,Produto com defeito,221,58.0,638
+413,2021-09-30,1,Produto com defeito,203,,638
+414,2021-09-30,1,Produto com defeito,269,63.0,638
+415,2021-10-01,1,Produto com defeito,7,62.0,639
+416,2021-10-01,1,Produto com defeito,81,60.0,639
+417,2021-10-01,1,Produto com defeito,220,31.0,639
+418,2021-10-01,1,Produto com defeito,201,57.0,639
+419,2021-10-01,1,Produto com defeito,7,63.0,639
+420,2021-10-02,1,Produto com defeito,224,76.0,640
+421,2021-10-02,1,Produto com defeito,245,95.0,640
+422,2021-10-02,1,Produto com defeito,7,55.0,640
+423,2021-10-02,1,Produto com defeito,91,47.0,640
+424,2021-10-02,1,Produto com defeito,292,53.0,640
+425,2021-10-02,1,Produto com defeito,60,47.0,640
+426,2021-10-03,1,Produto com defeito,248,38.0,641
+427,2021-10-04,1,Produto com defeito,193,45.0,642
+428,2021-10-04,1,Produto com defeito,56,88.0,642
+429,2021-10-04,1,Produto com defeito,285,76.0,642
+430,2021-10-04,1,Produto com defeito,36,55.0,642
+431,2021-10-05,1,Produto com defeito,8,66.0,643
+432,2021-10-05,1,Produto com defeito,90,76.0,643
+433,2021-10-05,1,Produto com defeito,39,75.0,643
+434,2021-10-06,1,Produto com defeito,193,66.0,644
+435,2021-10-06,1,Produto com defeito,240,72.0,644
+436,2021-10-06,1,Produto com defeito,7,41.0,644
+437,2021-10-06,1,Produto com defeito,106,57.0,644
+438,2021-10-06,1,Produto com defeito,70,62.0,644
+439,2021-10-06,1,Produto com defeito,271,85.0,644
+440,2021-10-07,1,Produto com defeito,233,58.0,645
+441,2021-10-07,1,Troca Indisponível,46,112.0,645
+442,2021-10-08,1,Produto com defeito,56,73.0,646
+443,2021-10-08,1,Produto com defeito,3,57.0,646
+444,2021-10-08,1,Produto com defeito,142,76.0,646
+445,2021-10-08,1,Produto com defeito,3,49.0,646
+446,2021-10-09,1,Produto com defeito,75,72.0,647
+447,2021-10-09,1,Produto com defeito,6,62.0,647
+448,2021-10-09,1,Produto com defeito,199,72.0,647
+449,2021-10-09,1,Produto com defeito,270,56.0,647
+450,2021-10-09,1,Produto com defeito,142,51.0,647
+451,2021-10-09,1,Troca Indisponível,30,112.0,647
+452,2021-10-09,1,Produto com defeito,52,57.0,647
+453,2021-10-09,1,Troca Indisponível,65,82.0,647
+454,2021-10-09,1,Produto com defeito,90,76.0,647
+455,2021-10-09,1,Produto com defeito,35,47.0,647
+456,2021-10-10,1,Troca Indisponível,67,60.0,648
+457,2021-10-10,1,Produto com defeito,7,82.0,648
+458,2021-10-10,1,Produto com defeito,3,65.0,648
+459,2021-10-10,1,Produto com defeito,7,62.0,648
+460,2021-10-10,1,Produto com defeito,25,47.0,648
+461,2021-10-10,1,Produto com defeito,292,95.0,648
+462,2021-10-10,1,Produto com defeito,219,45.0,648
+463,2021-10-10,1,Produto com defeito,65,95.0,648
+464,2021-10-11,1,Produto com defeito,170,71.0,649
+465,2021-10-11,1,Produto com defeito,220,63.0,649
+466,2021-10-11,1,Produto com defeito,3,121.0,649
+467,2021-10-11,1,Produto com defeito,64,51.0,649
+468,2021-10-12,1,Troca Indisponível,120,119.0,650
+469,2021-10-12,1,Produto com defeito,3,65.0,650
+470,2021-10-12,1,Produto com defeito,65,70.0,650
+471,2021-10-12,1,Produto com defeito,7,41.0,650
+472,2021-10-12,1,Produto com defeito,184,55.0,650
+473,2021-10-12,1,Produto com defeito,140,53.0,650
+474,2021-10-13,1,Troca Indisponível,65,72.0,651
+475,2021-10-13,1,Produto com defeito,248,43.0,651
+476,2021-10-13,1,Produto com defeito,207,49.0,651
+477,2021-10-14,1,Produto com defeito,37,61.0,652
+478,2021-10-14,1,Produto com defeito,75,53.0,652
+479,2021-10-14,1,Arrependimento,64,57.0,652
+480,2021-10-15,1,Produto com defeito,4,67.0,653
+481,2021-10-15,1,Arrependimento,4,38.0,653
+482,2021-10-16,1,Produto com defeito,222,45.0,654
+483,2021-10-16,1,Produto com defeito,6,66.0,654
+484,2021-10-16,1,Troca Indisponível,8,68.0,654
+485,2021-10-16,1,Produto com defeito,6,33.0,654
+486,2021-10-17,1,Produto com defeito,6,76.0,655
+487,2021-10-17,1,Produto com defeito,120,51.0,655
+488,2021-10-17,1,Produto com defeito,135,66.0,655
+489,2021-10-17,1,Produto com defeito,62,58.0,655
+490,2021-10-18,1,Produto com defeito,64,77.0,656
+491,2021-10-19,1,Produto com defeito,95,111.0,657
+492,2021-10-19,1,Produto com defeito,149,64.0,657
+493,2021-10-19,1,Produto com defeito,8,28.0,657
+494,2021-10-20,1,Produto com defeito,285,75.0,658
+495,2021-10-20,1,Produto com defeito,43,76.0,658
+496,2021-10-20,1,Produto com defeito,8,95.0,658
+497,2021-10-20,1,Troca Indisponível,283,82.0,658
+498,2021-10-20,1,Produto com defeito,85,62.0,658
+499,2021-10-21,1,Troca Indisponível,163,72.0,659
+500,2021-10-21,1,Produto com defeito,243,77.0,659
+501,2021-10-21,1,Produto com defeito,215,53.0,659
+502,2021-10-21,1,Produto com defeito,4,65.0,659
+503,2021-10-21,1,Produto com defeito,93,70.0,659
+504,2021-10-22,1,Produto com defeito,77,,660
+505,2021-10-22,1,Produto com defeito,134,51.0,660
+506,2021-10-22,1,Produto com defeito,158,,660
+507,2021-10-22,1,Produto com defeito,267,45.0,660
+508,2021-10-22,1,Produto com defeito,36,65.0,660
+509,2021-10-23,1,Produto com defeito,76,72.0,661
+510,2021-10-23,1,Produto com defeito,6,41.0,661
+511,2021-10-23,1,Produto com defeito,4,66.0,661
+512,2021-10-24,1,Arrependimento,7,55.0,662
+513,2021-10-24,1,Produto com defeito,154,75.0,662
+514,2021-10-24,1,Produto com defeito,260,50.0,662
+515,2021-10-25,1,Produto com defeito,92,49.0,663
+516,2021-10-25,1,Produto com defeito,65,46.0,663
+517,2021-10-25,1,Arrependimento,64,57.0,663
+518,2021-10-25,1,Troca Indisponível,62,109.0,663
+519,2021-10-25,1,Produto com defeito,256,66.0,663
+520,2021-10-26,1,Produto com defeito,6,44.0,664
+521,2021-10-26,1,Produto com defeito,6,63.0,664
+522,2021-10-26,1,Produto com defeito,220,47.0,664
+523,2021-10-26,1,Produto com defeito,231,51.0,664
+524,2021-10-26,1,Troca Indisponível,162,85.0,664
+525,2021-10-26,1,Produto com defeito,153,62.0,664
+526,2021-10-26,1,Produto com defeito,158,50.0,664
+527,2021-10-27,1,Produto com defeito,31,64.0,665
+528,2021-10-27,1,Arrependimento,64,68.0,665
+529,2021-10-28,1,Produto com defeito,108,72.0,666
+530,2021-10-28,1,Produto com defeito,171,76.0,666
+531,2021-10-28,1,Produto com defeito,212,94.0,666
+532,2021-10-28,1,Produto com defeito,224,54.0,666
+533,2021-10-28,1,Produto com defeito,3,64.0,666
+534,2021-10-28,1,Produto com defeito,3,57.0,666
+535,2021-10-28,1,Produto com defeito,53,91.0,666
+536,2021-10-29,1,Produto com defeito,34,61.0,667
+537,2021-10-29,1,Produto com defeito,106,50.0,667
+538,2021-10-29,1,Produto com defeito,223,112.0,667
+539,2021-10-29,1,Produto com defeito,7,58.0,667
+540,2021-10-29,1,Produto com defeito,8,57.0,667
+541,2021-10-30,1,Produto com defeito,72,65.0,668
+542,2021-10-30,1,Produto com defeito,65,118.0,668
+543,2021-10-30,1,Produto com defeito,146,31.0,668
+544,2021-10-30,1,Produto com defeito,151,26.0,668
+545,2021-10-31,1,Produto com defeito,205,79.0,669
+546,2021-10-31,1,Produto com defeito,140,53.0,669
+547,2021-10-31,1,Arrependimento,7,51.0,669
+548,2021-10-31,1,Produto com defeito,95,31.0,669
+549,2021-10-31,1,Produto com defeito,200,63.0,669
+550,2021-10-31,1,Produto com defeito,81,86.0,669
+551,2021-10-31,1,Produto com defeito,64,67.0,669
+552,2021-11-01,1,Produto com defeito,257,57.0,670
+553,2021-11-01,1,Produto com defeito,275,62.0,670
+554,2021-11-01,1,Produto com defeito,220,63.0,670
+555,2021-11-01,1,Produto com defeito,278,47.0,670
+556,2021-11-02,1,Produto com defeito,179,53.0,671
+557,2021-11-02,1,Produto com defeito,102,41.0,671
+558,2021-11-02,1,Produto com defeito,7,57.0,671
+559,2021-11-02,1,Produto com defeito,12,55.0,671
+560,2021-11-02,1,Produto com defeito,8,30.0,671
+561,2021-11-03,1,Produto com defeito,86,124.0,672
+562,2021-11-03,1,Produto com defeito,64,50.0,672
+563,2021-11-03,1,Produto com defeito,81,39.0,672
+564,2021-11-03,1,Produto com defeito,157,68.0,672
+565,2021-11-04,1,Produto com defeito,65,75.0,673
+566,2021-11-04,1,Produto com defeito,59,63.0,673
+567,2021-11-05,1,Produto com defeito,157,62.0,674
+568,2021-11-05,1,Produto com defeito,159,76.0,674
+569,2021-11-05,1,Produto com defeito,53,47.0,674
+570,2021-11-06,1,Produto com defeito,154,66.0,675
+571,2021-11-06,2,Produto com defeito,16,57.0,675
+572,2021-11-07,1,Produto com defeito,185,28.0,676
+573,2021-11-07,2,Produto com defeito,283,57.0,676
+574,2021-11-07,1,Produto com defeito,217,62.0,676
+575,2021-11-07,1,Produto com defeito,41,49.0,676
+576,2021-11-07,1,Produto com defeito,208,57.0,676
+577,2021-11-07,1,Produto com defeito,272,57.0,676
+578,2021-11-07,1,Produto com defeito,3,95.0,676
+579,2021-11-07,1,Produto com defeito,260,65.0,676
+580,2021-11-07,1,Produto com defeito,4,67.0,676
+581,2021-11-08,1,Produto com defeito,29,62.0,677
+582,2021-11-08,1,Produto com defeito,251,102.0,677
+583,2021-11-08,1,Produto com defeito,166,73.0,677
+584,2021-11-09,1,Produto com defeito,109,62.0,678
+585,2021-11-09,1,Produto com defeito,32,64.0,678
+586,2021-11-09,1,Produto com defeito,235,57.0,678
+587,2021-11-09,1,Produto com defeito,21,57.0,678
+588,2021-11-10,1,Produto com defeito,7,29.0,679
+589,2021-11-10,1,Produto com defeito,103,51.0,679
+590,2021-11-10,1,Produto com defeito,65,63.0,679
+591,2021-11-10,1,Produto com defeito,264,45.0,679
+592,2021-11-10,1,Produto com defeito,138,66.0,679
+593,2021-11-11,1,Produto com defeito,236,64.0,680
+594,2021-11-12,1,Produto com defeito,64,76.0,681
+595,2021-11-12,1,Não informado,7,46.0,681
+596,2021-11-12,1,Produto com defeito,13,57.0,681
+597,2021-11-12,1,Produto com defeito,189,95.0,681
+598,2021-11-12,1,Produto com defeito,203,50.0,681
+599,2021-11-13,1,Produto com defeito,77,45.0,682
+600,2021-11-13,1,Produto com defeito,270,89.0,682
+601,2021-11-13,1,Produto com defeito,179,39.0,682
+602,2021-11-14,1,Produto com defeito,4,75.0,683
+603,2021-11-14,1,Produto com defeito,66,111.0,683
+604,2021-11-14,1,Produto com defeito,65,62.0,683
+605,2021-11-14,1,Produto com defeito,95,53.0,683
+606,2021-11-14,1,Produto com defeito,273,58.0,683
+607,2021-11-14,1,Produto com defeito,165,65.0,683
+608,2021-11-14,1,Produto com defeito,6,96.0,683
+609,2021-11-14,1,Produto com defeito,211,53.0,683
+610,2021-11-14,1,Produto com defeito,3,57.0,683
+611,2021-11-15,1,Produto com defeito,6,76.0,684
+612,2021-11-15,1,Produto com defeito,179,62.0,684
+613,2021-11-15,1,Produto com defeito,179,81.0,684
+614,2021-11-16,1,Arrependimento,64,63.0,685
+615,2021-11-16,1,Produto com defeito,8,58.0,685
+616,2021-11-17,1,Produto com defeito,8,76.0,686
+617,2021-11-17,1,Produto com defeito,132,,686
+618,2021-11-17,1,Produto com defeito,52,86.0,686
+619,2021-11-17,1,Produto com defeito,289,88.0,686
+620,2021-11-17,1,Produto com defeito,192,30.0,686
+621,2021-11-18,1,Produto com defeito,272,45.0,687
+622,2021-11-18,1,Produto com defeito,8,76.0,687
+623,2021-11-18,1,Produto com defeito,100,64.0,687
+624,2021-11-18,1,Produto com defeito,115,88.0,687
+625,2021-11-18,1,Produto com defeito,12,50.0,687
+626,2021-11-18,1,Produto com defeito,154,64.0,687
+627,2021-11-18,1,Produto com defeito,6,47.0,687
+628,2021-11-18,1,Não informado,7,90.0,687
+629,2021-11-18,1,Produto com defeito,6,86.0,687
+630,2021-11-19,1,Produto com defeito,65,64.0,688
+631,2021-11-19,1,Produto com defeito,38,32.0,688
+632,2021-11-19,1,Produto com defeito,53,48.0,688
+633,2021-11-19,1,Produto com defeito,3,50.0,688
+634,2021-11-19,1,Produto com defeito,4,86.0,688
+635,2021-11-19,1,Produto com defeito,134,55.0,688
+636,2021-11-19,1,Produto com defeito,3,55.0,688
+637,2021-11-19,1,Arrependimento,64,101.0,688
+638,2021-11-20,1,Produto com defeito,74,109.0,689
+639,2021-11-20,1,Troca Indisponível,83,80.0,689
+640,2021-11-20,1,Produto com defeito,283,58.0,689
+641,2021-11-20,1,Produto com defeito,64,47.0,689
+642,2021-11-20,1,Produto com defeito,190,88.0,689
+643,2021-11-21,1,Produto com defeito,6,64.0,690
+644,2021-11-21,1,Arrependimento,4,98.0,690
+645,2021-11-21,1,Produto com defeito,149,29.0,690
+646,2021-11-21,1,Produto com defeito,156,82.0,690
+647,2021-11-22,1,Produto com defeito,232,42.0,691
+648,2021-11-22,1,Produto com defeito,113,66.0,691
+649,2021-11-22,1,Produto com defeito,6,64.0,691
+650,2021-11-22,1,Produto com defeito,12,68.0,691
+651,2021-11-22,1,Produto com defeito,141,55.0,691
+652,2021-11-23,1,Produto com defeito,245,62.0,692
+653,2021-11-23,1,Produto com defeito,64,45.0,692
+654,2021-11-23,1,Produto com defeito,3,53.0,692
+655,2021-11-23,1,Produto com defeito,65,119.0,692
+656,2021-11-23,1,Não informado,4,55.0,692
+657,2021-11-24,1,Produto com defeito,3,64.0,693
+658,2021-11-24,1,Produto com defeito,173,63.0,693
+659,2021-11-24,1,Produto com defeito,63,73.0,693
+660,2021-11-24,1,Produto com defeito,3,31.0,693
+661,2021-11-24,1,Produto com defeito,3,62.0,693
+662,2021-11-25,1,Produto com defeito,67,66.0,694
+663,2021-11-25,1,Produto com defeito,83,94.0,694
+664,2021-11-25,1,Produto com defeito,8,63.0,694
+665,2021-11-26,1,Produto com defeito,64,47.0,695
+666,2021-11-26,1,Produto com defeito,64,45.0,695
+667,2021-11-26,1,Produto com defeito,190,94.0,695
+668,2021-11-27,1,Produto com defeito,287,63.0,696
+669,2021-11-27,1,Produto com defeito,290,80.0,696
+670,2021-11-28,1,Produto com defeito,288,76.0,697
+671,2021-11-28,1,Produto com defeito,8,116.0,697
+672,2021-11-28,1,Produto com defeito,123,51.0,697
+673,2021-11-28,1,Produto com defeito,65,57.0,697
+674,2021-11-28,1,Produto com defeito,6,53.0,697
+675,2021-11-28,1,Não informado,4,111.0,697
+676,2021-11-28,1,Produto com defeito,182,57.0,697
+677,2021-11-28,1,Produto com defeito,288,62.0,697
+678,2021-11-29,1,Produto com defeito,105,95.0,698
+679,2021-11-29,1,Produto com defeito,243,57.0,698
+680,2021-11-29,1,Produto com defeito,9,45.0,698
+681,2021-11-30,1,Produto com defeito,65,119.0,699
+682,2021-11-30,1,Produto com defeito,222,55.0,699
+683,2021-11-30,1,Não informado,64,95.0,699
+684,2021-11-30,1,Troca Indisponível,97,119.0,699
+685,2021-11-30,1,Produto com defeito,7,46.0,699
+686,2021-12-01,1,Produto com defeito,135,53.0,700
+687,2021-12-01,1,Produto com defeito,8,95.0,700
+688,2021-12-01,1,Produto com defeito,68,64.0,700
+689,2021-12-01,1,Arrependimento,7,115.0,700
+690,2021-12-01,1,Troca Indisponível,8,72.0,700
+691,2021-12-01,1,Não informado,64,57.0,700
+692,2021-12-01,1,Produto com defeito,47,55.0,700
+693,2021-12-01,1,Produto com defeito,32,49.0,700
+694,2021-12-02,1,Produto com defeito,202,124.0,701
+695,2021-12-03,1,Produto com defeito,24,63.0,702
+696,2021-12-03,1,Produto com defeito,260,95.0,702
+697,2021-12-03,1,Produto com defeito,3,82.0,702
+698,2021-12-03,1,Arrependimento,7,63.0,702
+699,2021-12-03,1,Produto com defeito,64,85.0,702
+700,2021-12-03,1,Produto com defeito,156,64.0,702
+701,2021-12-04,1,Produto com defeito,33,62.0,703
+702,2021-12-04,1,Produto com defeito,277,70.0,703
+703,2021-12-04,1,Produto com defeito,3,57.0,703
+704,2021-12-04,1,Produto com defeito,3,47.0,703
+705,2021-12-05,1,Produto com defeito,8,55.0,704
+706,2021-12-05,1,Produto com defeito,3,63.0,704
+707,2021-12-05,1,Não informado,4,62.0,704
+708,2021-12-05,1,Produto com defeito,98,30.0,704
+709,2021-12-05,1,Produto com defeito,9,57.0,704
+710,2021-12-05,1,Produto com defeito,215,55.0,704
+711,2021-12-05,1,Produto com defeito,207,53.0,704
+712,2021-12-06,1,Produto com defeito,4,63.0,705
+713,2021-12-06,1,Produto com defeito,65,53.0,705
+714,2021-12-06,1,Produto com defeito,39,66.0,705
+715,2021-12-06,1,Produto com defeito,64,126.0,705
+716,2021-12-07,1,Arrependimento,7,75.0,706
+717,2021-12-07,1,Produto com defeito,260,63.0,706
+718,2021-12-07,1,Produto com defeito,70,49.0,706
+719,2021-12-07,1,Troca Indisponível,47,124.0,706
+720,2021-12-07,1,Produto com defeito,50,64.0,706
+721,2021-12-07,1,Produto com defeito,281,122.0,706
+722,2021-12-07,1,Produto com defeito,4,99.0,706
+723,2021-12-07,1,Produto com defeito,43,107.0,706
+724,2021-12-08,1,Produto com defeito,246,55.0,707
+725,2021-12-08,1,Produto com defeito,47,87.0,707
+726,2021-12-08,1,Não informado,7,54.0,707
+727,2021-12-08,1,Produto com defeito,110,80.0,707
+728,2021-12-09,1,Produto com defeito,4,72.0,708
+729,2021-12-09,1,Produto com defeito,224,76.0,708
+730,2021-12-09,1,Produto com defeito,92,51.0,708
+731,2021-12-09,1,Produto com defeito,249,65.0,708
+732,2021-12-09,1,Arrependimento,7,91.0,708
+733,2021-12-09,1,Produto com defeito,3,118.0,708
+734,2021-12-09,1,Produto com defeito,232,45.0,708
+735,2021-12-09,1,Produto com defeito,183,45.0,708
+736,2021-12-09,1,Produto com defeito,7,51.0,708
+737,2021-12-10,1,Produto com defeito,3,65.0,709
+738,2021-12-10,1,Produto com defeito,89,62.0,709
+739,2021-12-11,1,Produto com defeito,63,26.0,710
+740,2021-12-11,1,Produto com defeito,255,119.0,710
+741,2021-12-11,1,Produto com defeito,71,57.0,710
+742,2021-12-12,1,Produto com defeito,50,64.0,711
+743,2021-12-12,1,Produto com defeito,51,55.0,711
+744,2021-12-12,1,Produto com defeito,4,55.0,711
+745,2021-12-12,1,Produto com defeito,3,51.0,711
+746,2021-12-12,1,Produto com defeito,4,73.0,711
+747,2021-12-12,1,Arrependimento,4,62.0,711
+748,2021-12-12,1,Produto com defeito,255,66.0,711
+749,2021-12-13,1,Produto com defeito,188,76.0,712
+750,2021-12-13,1,Produto com defeito,3,66.0,712
+751,2021-12-13,1,Produto com defeito,291,95.0,712
+752,2021-12-13,1,Arrependimento,7,47.0,712
+753,2021-12-13,1,Arrependimento,4,72.0,712
+754,2021-12-13,1,Produto com defeito,64,48.0,712
+755,2021-12-13,1,Produto com defeito,182,51.0,712
+756,2021-12-14,1,Arrependimento,64,49.0,713
+757,2021-12-14,1,Produto com defeito,64,45.0,713
+758,2021-12-14,1,Produto com defeito,64,64.0,713
+759,2021-12-15,1,Produto com defeito,6,29.0,714
+760,2021-12-15,1,Produto com defeito,284,62.0,714
+761,2021-12-15,1,Produto com defeito,80,54.0,714
+762,2021-12-15,1,Troca Indisponível,65,68.0,714
+763,2021-12-15,1,Produto com defeito,4,63.0,714
+764,2021-12-15,1,Produto com defeito,260,58.0,714
+765,2021-12-15,1,Produto com defeito,48,95.0,714
+766,2021-12-15,1,Produto com defeito,217,125.0,714
+767,2021-12-15,1,Arrependimento,4,76.0,714
+768,2021-12-16,1,Produto com defeito,177,76.0,715
+769,2021-12-16,1,Produto com defeito,157,51.0,715
+770,2021-12-16,1,Produto com defeito,8,30.0,715
+771,2021-12-16,1,Produto com defeito,90,94.0,715
+772,2021-12-17,1,Produto com defeito,279,124.0,716
+773,2021-12-17,1,Não informado,64,70.0,716
+774,2021-12-17,1,Produto com defeito,231,64.0,716
+775,2021-12-17,1,Produto com defeito,98,90.0,716
+776,2021-12-17,1,Produto com defeito,41,63.0,716
+777,2021-12-17,1,Produto com defeito,218,65.0,716
+778,2021-12-17,1,Produto com defeito,165,57.0,716
+779,2021-12-18,1,Produto com defeito,244,31.0,717
+780,2021-12-18,1,Produto com defeito,3,57.0,717
+781,2021-12-19,1,Produto com defeito,281,64.0,718
+782,2021-12-19,1,Produto com defeito,37,84.0,718
+783,2021-12-19,1,Produto com defeito,79,42.0,718
+784,2021-12-20,1,Produto com defeito,59,47.0,719
+785,2021-12-20,1,Produto com defeito,162,62.0,719
+786,2021-12-20,1,Produto com defeito,193,72.0,719
+787,2021-12-20,1,Arrependimento,7,95.0,719
+788,2021-12-20,1,Arrependimento,4,93.0,719
+789,2021-12-21,1,Produto com defeito,208,57.0,720
+790,2021-12-21,1,Arrependimento,7,41.0,720
+791,2021-12-21,1,Produto com defeito,45,57.0,720
+792,2021-12-21,1,Produto com defeito,194,76.0,720
+793,2021-12-22,1,Produto com defeito,149,30.0,721
+794,2021-12-23,1,Produto com defeito,256,53.0,722
+795,2021-12-23,1,Produto com defeito,65,57.0,722
+796,2021-12-23,1,Troca Indisponível,223,85.0,722
+797,2021-12-23,1,Produto com defeito,160,53.0,722
+798,2021-12-23,1,Arrependimento,64,94.0,722
+799,2021-12-24,1,Produto com defeito,119,76.0,723
+800,2021-12-24,1,Produto com defeito,3,65.0,723
+801,2021-12-24,1,Produto com defeito,114,70.0,723
+802,2021-12-24,1,Produto com defeito,206,109.0,723
+803,2021-12-24,1,Produto com defeito,7,80.0,723
+804,2021-12-24,1,Produto com defeito,181,57.0,723
+805,2021-12-24,1,Produto com defeito,3,47.0,723
+806,2021-12-24,1,Produto com defeito,64,51.0,723
+807,2021-12-25,1,Produto com defeito,7,55.0,724
+808,2021-12-25,1,Produto com defeito,29,64.0,724
+809,2021-12-25,1,Produto com defeito,255,119.0,724
+810,2021-12-25,1,Produto com defeito,274,74.0,724
+811,2021-12-25,1,Produto com defeito,130,53.0,724
+812,2021-12-25,1,Produto com defeito,282,72.0,724
+813,2021-12-25,1,Produto com defeito,240,56.0,724
+814,2021-12-25,1,Produto com defeito,119,51.0,724
+815,2021-12-25,1,Produto com defeito,134,60.0,724
+816,2021-12-26,1,Troca Indisponível,169,60.0,725
+817,2021-12-26,1,Produto com defeito,8,45.0,725
+818,2021-12-26,1,Produto com defeito,230,55.0,725
+819,2021-12-26,1,Produto com defeito,285,63.0,725
+820,2021-12-26,1,Produto com defeito,3,45.0,725
+821,2021-12-26,1,Produto com defeito,276,40.0,725
+822,2021-12-26,1,Não informado,64,63.0,725
+823,2021-12-27,1,Produto com defeito,4,63.0,726
+824,2021-12-27,1,Produto com defeito,3,45.0,726
+825,2021-12-27,1,Produto com defeito,129,76.0,726
+826,2021-12-28,1,Arrependimento,64,86.0,727
+827,2021-12-28,1,Produto com defeito,10,55.0,727
+828,2021-12-28,1,Produto com defeito,67,58.0,727
+829,2021-12-28,1,Produto com defeito,7,65.0,727
+830,2021-12-28,1,Produto com defeito,247,57.0,727
+831,2021-12-28,1,Produto com defeito,236,55.0,727
+832,2021-12-28,1,Produto com defeito,49,89.0,727
+833,2021-12-28,1,Produto com defeito,8,,727
+834,2021-12-29,1,Produto com defeito,104,94.0,728
+835,2021-12-29,1,Produto com defeito,253,63.0,728
+836,2021-12-30,1,Produto com defeito,132,53.0,729
+837,2021-12-30,1,Produto com defeito,6,95.0,729
+838,2021-12-30,1,Produto com defeito,64,49.0,729
+839,2021-12-30,1,Arrependimento,7,33.0,729
+840,2021-12-30,1,Produto com defeito,149,94.0,729
+841,2021-12-30,1,Produto com defeito,3,77.0,729
+842,2021-12-30,1,Produto com defeito,211,56.0,729
+843,2021-12-31,1,Produto com defeito,86,72.0,730
+844,2021-12-31,1,Arrependimento,4,65.0,730
+845,2021-12-31,1,Produto com defeito,244,70.0,730
+846,2021-12-31,1,Produto com defeito,207,57.0,730
+847,2021-12-31,1,Produto com defeito,75,71.0,730
+848,2021-12-31,1,Produto com defeito,21,45.0,730
+849,2022-01-01,1,Produto com defeito,45,63.0,731
+850,2022-01-01,1,Produto com defeito,30,57.0,731
+851,2022-01-01,2,Produto com defeito,41,45.0,731
+852,2022-01-01,1,Não informado,7,63.0,731
+853,2022-01-01,1,Produto com defeito,203,66.0,731
+854,2022-01-02,1,Produto com defeito,169,65.0,732
+855,2022-01-02,1,Produto com defeito,198,53.0,732
+856,2022-01-02,1,Produto com defeito,62,45.0,732
+857,2022-01-02,1,Produto com defeito,3,55.0,732
+858,2022-01-02,1,Produto com defeito,138,63.0,732
+859,2022-01-02,1,Produto com defeito,93,55.0,732
+860,2022-01-02,1,Produto com defeito,180,106.0,732
+861,2022-01-03,1,Produto com defeito,8,88.0,733
+862,2022-01-03,1,Produto com defeito,64,66.0,733
+863,2022-01-03,1,Produto com defeito,198,57.0,733
+864,2022-01-03,1,Produto com defeito,235,49.0,733
+865,2022-01-03,1,Produto com defeito,3,76.0,733
+866,2022-01-03,1,Produto com defeito,86,57.0,733
+867,2022-01-04,1,Produto com defeito,107,73.0,734
+868,2022-01-04,1,Arrependimento,7,94.0,734
+869,2022-01-05,1,Produto com defeito,187,45.0,735
+870,2022-01-05,1,Produto com defeito,4,73.0,735
+871,2022-01-05,1,Produto com defeito,39,55.0,735
+872,2022-01-05,1,Produto com defeito,91,76.0,735
+873,2022-01-06,1,Produto com defeito,4,45.0,736
+874,2022-01-06,1,Produto com defeito,8,48.0,736
+875,2022-01-06,1,Troca Indisponível,252,72.0,736
+876,2022-01-06,1,Produto com defeito,111,30.0,736
+877,2022-01-07,1,Produto com defeito,285,64.0,737
+878,2022-01-07,1,Produto com defeito,171,87.0,737
+879,2022-01-07,1,Produto com defeito,175,27.0,737
+880,2022-01-08,1,Produto com defeito,127,76.0,738
+881,2022-01-08,1,Produto com defeito,130,68.0,738
+882,2022-01-08,1,Produto com defeito,127,66.0,738
+883,2022-01-08,1,Produto com defeito,4,95.0,738
+884,2022-01-09,1,Produto com defeito,159,62.0,739
+885,2022-01-09,1,Produto com defeito,33,45.0,739
+886,2022-01-09,1,Produto com defeito,81,124.0,739
+887,2022-01-09,1,Produto com defeito,11,55.0,739
+888,2022-01-10,1,Produto com defeito,243,64.0,740
+889,2022-01-10,1,Produto com defeito,254,54.0,740
+890,2022-01-10,1,Troca Indisponível,250,80.0,740
+891,2022-01-10,1,Produto com defeito,216,73.0,740
+892,2022-01-10,1,Produto com defeito,291,58.0,740
+893,2022-01-10,1,Produto com defeito,38,53.0,740
+894,2022-01-10,1,Produto com defeito,3,95.0,740
+895,2022-01-11,1,Produto com defeito,224,94.0,741
+896,2022-01-11,1,Produto com defeito,224,74.0,741
+897,2022-01-11,1,Produto com defeito,4,47.0,741
+898,2022-01-11,1,Produto com defeito,180,65.0,741
+899,2022-01-11,1,Produto com defeito,64,64.0,741
+900,2022-01-11,1,Produto com defeito,148,62.0,741
+901,2022-01-11,1,Produto com defeito,40,53.0,741
+902,2022-01-11,1,Produto com defeito,33,57.0,741
+903,2022-01-11,1,Produto com defeito,81,94.0,741
+904,2022-01-11,1,Produto com defeito,65,84.0,741
+905,2022-01-11,1,Troca Indisponível,179,82.0,741
+906,2022-01-12,1,Produto com defeito,53,94.0,742
+907,2022-01-12,1,Produto com defeito,4,65.0,742
+908,2022-01-12,1,Produto com defeito,108,97.0,742
+909,2022-01-12,1,Produto com defeito,57,45.0,742
+910,2022-01-13,1,Produto com defeito,3,47.0,743
+911,2022-01-13,1,Produto com defeito,181,97.0,743
+912,2022-01-14,1,Produto com defeito,208,31.0,744
+913,2022-01-14,1,Produto com defeito,62,66.0,744
+914,2022-01-14,1,Produto com defeito,61,26.0,744
+915,2022-01-14,1,Produto com defeito,1,56.0,744
+916,2022-01-14,1,Produto com defeito,238,47.0,744
+917,2022-01-15,1,Arrependimento,4,60.0,745
+918,2022-01-15,1,Produto com defeito,7,50.0,745
+919,2022-01-15,1,Produto com defeito,102,57.0,745
+920,2022-01-15,1,Produto com defeito,64,58.0,745
+921,2022-01-15,1,Produto com defeito,234,51.0,745
+922,2022-01-15,1,Produto com defeito,34,41.0,745
+923,2022-01-15,1,Não informado,7,85.0,745
+924,2022-01-15,1,Produto com defeito,138,47.0,745
+925,2022-01-15,1,Produto com defeito,65,62.0,745
+926,2022-01-16,1,Produto com defeito,47,49.0,746
+927,2022-01-16,1,Não informado,64,74.0,746
+928,2022-01-17,1,Produto com defeito,200,55.0,747
+929,2022-01-17,1,Produto com defeito,136,64.0,747
+930,2022-01-17,1,Produto com defeito,8,63.0,747
+931,2022-01-17,1,Produto com defeito,121,57.0,747
+932,2022-01-17,1,Produto com defeito,274,47.0,747
+933,2022-01-17,1,Produto com defeito,168,94.0,747
+934,2022-01-17,1,Produto com defeito,207,57.0,747
+935,2022-01-17,1,Produto com defeito,137,66.0,747
+936,2022-01-18,1,Arrependimento,64,63.0,748
+937,2022-01-18,1,Produto com defeito,292,88.0,748
+938,2022-01-18,1,Produto com defeito,138,63.0,748
+939,2022-01-18,2,Arrependimento,64,109.0,748
+940,2022-01-18,1,Produto com defeito,106,64.0,748
+941,2022-01-18,1,Produto com defeito,8,91.0,748
+942,2022-01-18,1,Produto com defeito,4,124.0,748
+943,2022-01-18,1,Produto com defeito,42,57.0,748
+944,2022-01-18,1,Arrependimento,7,47.0,748
+945,2022-01-19,1,Arrependimento,7,62.0,749
+946,2022-01-19,1,Não informado,64,55.0,749
+947,2022-01-19,1,Produto com defeito,97,50.0,749
+948,2022-01-19,1,Troca Indisponível,65,118.0,749
+949,2022-01-19,1,Produto com defeito,99,70.0,749
+950,2022-01-20,1,Troca Indisponível,237,56.0,750
+951,2022-01-20,1,Produto com defeito,3,94.0,750
+952,2022-01-20,1,Produto com defeito,45,58.0,750
+953,2022-01-20,1,Produto com defeito,218,66.0,750
+954,2022-01-20,1,Produto com defeito,64,53.0,750
+955,2022-01-20,1,Produto com defeito,8,59.0,750
+956,2022-01-21,1,Produto com defeito,229,57.0,751
+957,2022-01-21,1,Produto com defeito,257,55.0,751
+958,2022-01-21,1,Produto com defeito,65,47.0,751
+959,2022-01-21,1,Produto com defeito,158,68.0,751
+960,2022-01-21,1,Produto com defeito,140,45.0,751
+961,2022-01-22,1,Produto com defeito,72,47.0,752
+962,2022-01-22,1,Produto com defeito,7,95.0,752
+963,2022-01-22,1,Produto com defeito,74,49.0,752
+964,2022-01-22,1,Produto com defeito,30,47.0,752
+965,2022-01-22,1,Produto com defeito,208,53.0,752
+966,2022-01-22,1,Produto com defeito,46,57.0,752
+967,2022-01-22,1,Produto com defeito,8,53.0,752
+968,2022-01-23,1,Produto com defeito,227,72.0,753
+969,2022-01-23,1,Produto com defeito,227,51.0,753
+970,2022-01-24,1,Produto com defeito,10,55.0,754
+971,2022-01-24,2,Produto com defeito,200,57.0,754
+972,2022-01-25,1,Produto com defeito,107,47.0,755
+973,2022-01-25,1,Produto com defeito,233,45.0,755
+974,2022-01-26,1,Produto com defeito,64,76.0,756
+975,2022-01-26,1,Produto com defeito,196,51.0,756
+976,2022-01-26,1,Produto com defeito,273,98.0,756
+977,2022-01-26,1,Produto com defeito,6,57.0,756
+978,2022-01-26,1,Produto com defeito,280,65.0,756
+979,2022-01-26,1,Arrependimento,64,65.0,756
+980,2022-01-27,1,Arrependimento,7,102.0,757
+981,2022-01-27,1,Produto com defeito,8,63.0,757
+982,2022-01-27,1,Produto com defeito,171,66.0,757
+983,2022-01-28,1,Produto com defeito,283,65.0,758
+984,2022-01-28,1,Produto com defeito,290,66.0,758
+985,2022-01-28,1,Produto com defeito,8,73.0,758
+986,2022-01-28,1,Arrependimento,4,57.0,758
+987,2022-01-28,1,Produto com defeito,116,31.0,758
+988,2022-01-28,1,Produto com defeito,89,26.0,758
+989,2022-01-28,1,Produto com defeito,64,88.0,758
+990,2022-01-28,1,Produto com defeito,8,109.0,758
+991,2022-01-28,1,Produto com defeito,199,51.0,758
+992,2022-01-29,1,Produto com defeito,6,46.0,759
+993,2022-01-29,1,Produto com defeito,171,63.0,759
+994,2022-01-29,1,Produto com defeito,65,65.0,759
+995,2022-01-29,1,Produto com defeito,83,73.0,759
+996,2022-01-29,1,Produto com defeito,265,75.0,759
+997,2022-01-29,1,Produto com defeito,89,51.0,759
+998,2022-01-30,1,Produto com defeito,8,63.0,760
+999,2022-01-30,1,Arrependimento,7,80.0,760
+1000,2022-01-31,1,Produto com defeito,203,57.0,761
+1001,2022-01-31,1,Produto com defeito,152,65.0,761
+1002,2022-01-31,1,Produto com defeito,8,45.0,761
+1003,2022-01-31,1,Produto com defeito,131,95.0,761
+1004,2022-02-01,1,Produto com defeito,89,57.0,762
+1005,2022-02-01,1,Produto com defeito,234,76.0,762
+1006,2022-02-01,1,Produto com defeito,200,121.0,762
+1007,2022-02-01,1,Produto com defeito,65,57.0,762
+1008,2022-02-01,1,Produto com defeito,258,66.0,762
+1009,2022-02-01,1,Produto com defeito,285,72.0,762
+1010,2022-02-01,1,Produto com defeito,6,63.0,762
+1011,2022-02-02,1,Produto com defeito,149,57.0,763
+1012,2022-02-02,1,Produto com defeito,4,60.0,763
+1013,2022-02-02,1,Produto com defeito,49,47.0,763
+1014,2022-02-02,1,Produto com defeito,71,58.0,763
+1015,2022-02-03,1,Produto com defeito,132,76.0,764
+1016,2022-02-04,1,Produto com defeito,254,47.0,765
+1017,2022-02-04,2,Produto com defeito,7,76.0,765
+1018,2022-02-04,1,Produto com defeito,8,81.0,765
+1019,2022-02-05,1,Produto com defeito,271,57.0,766
+1020,2022-02-05,1,Produto com defeito,3,50.0,766
+1021,2022-02-05,1,Produto com defeito,7,55.0,766
+1022,2022-02-05,1,Produto com defeito,49,62.0,766
+1023,2022-02-05,1,Troca Indisponível,65,109.0,766
+1024,2022-02-05,1,Produto com defeito,167,95.0,766
+1025,2022-02-05,1,Produto com defeito,137,62.0,766
+1026,2022-02-05,1,Produto com defeito,3,67.0,766
+1027,2022-02-06,1,Produto com defeito,279,72.0,767
+1028,2022-02-06,1,Produto com defeito,71,66.0,767
+1029,2022-02-06,1,Produto com defeito,217,45.0,767
+1030,2022-02-06,1,Produto com defeito,6,63.0,767
+1031,2022-02-06,1,Produto com defeito,11,51.0,767
+1032,2022-02-06,1,Produto com defeito,65,70.0,767
+1033,2022-02-06,1,Arrependimento,4,95.0,767
+1034,2022-02-06,1,Produto com defeito,232,88.0,767
+1035,2022-02-06,1,Produto com defeito,168,121.0,767
+1036,2022-02-07,1,Produto com defeito,68,101.0,768
+1037,2022-02-07,1,Produto com defeito,6,119.0,768
+1038,2022-02-07,1,Arrependimento,4,88.0,768
+1039,2022-02-07,1,Produto com defeito,223,70.0,768
+1040,2022-02-07,1,Produto com defeito,16,89.0,768
+1041,2022-02-07,1,Produto com defeito,239,102.0,768
+1042,2022-02-07,1,Produto com defeito,226,63.0,768
+1043,2022-02-07,1,Arrependimento,7,62.0,768
+1044,2022-02-07,1,Produto com defeito,169,70.0,768
+1045,2022-02-08,1,Produto com defeito,104,53.0,769
+1046,2022-02-08,1,Produto com defeito,275,62.0,769
+1047,2022-02-08,1,Produto com defeito,9,62.0,769
+1048,2022-02-08,1,Produto com defeito,264,53.0,769
+1049,2022-02-08,1,Produto com defeito,221,57.0,769
+1050,2022-02-09,1,Produto com defeito,56,32.0,770
+1051,2022-02-09,1,Produto com defeito,91,57.0,770
+1052,2022-02-09,1,Produto com defeito,129,98.0,770
+1053,2022-02-10,1,Produto com defeito,99,72.0,771
+1054,2022-02-10,1,Produto com defeito,117,109.0,771
+1055,2022-02-11,1,Troca Indisponível,10,119.0,772
+1056,2022-02-11,1,Produto com defeito,250,57.0,772
+1057,2022-02-11,2,Produto com defeito,179,62.0,772
+1058,2022-02-11,1,Produto com defeito,71,47.0,772
+1059,2022-02-11,1,Produto com defeito,61,42.0,772
+1060,2022-02-11,1,Produto com defeito,208,70.0,772
+1061,2022-02-12,1,Não informado,7,57.0,773
+1062,2022-02-12,1,Produto com defeito,128,57.0,773
+1063,2022-02-12,1,Produto com defeito,288,76.0,773
+1064,2022-02-12,1,Produto com defeito,109,66.0,773
+1065,2022-02-12,1,Produto com defeito,247,47.0,773
+1066,2022-02-12,1,Produto com defeito,60,76.0,773
+1067,2022-02-12,1,Produto com defeito,170,66.0,773
+1068,2022-02-12,1,Produto com defeito,65,45.0,773
+1069,2022-02-13,1,Produto com defeito,174,47.0,774
+1070,2022-02-13,1,Produto com defeito,156,55.0,774
+1071,2022-02-13,1,Produto com defeito,227,63.0,774
+1072,2022-02-14,1,Troca Indisponível,58,56.0,775
+1073,2022-02-14,1,Produto com defeito,116,51.0,775
+1074,2022-02-14,1,Produto com defeito,67,95.0,775
+1075,2022-02-14,1,Produto com defeito,137,29.0,775
+1076,2022-02-14,1,Não informado,4,57.0,775
+1077,2022-02-14,1,Produto com defeito,210,76.0,775
+1078,2022-02-15,1,Troca Indisponível,65,72.0,776
+1079,2022-02-15,1,Produto com defeito,42,73.0,776
+1080,2022-02-15,1,Produto com defeito,3,50.0,776
+1081,2022-02-15,1,Produto com defeito,3,57.0,776
+1082,2022-02-15,1,Produto com defeito,258,46.0,776
+1083,2022-02-16,1,Produto com defeito,3,58.0,777
+1084,2022-02-17,1,Produto com defeito,221,55.0,778
+1085,2022-02-17,1,Produto com defeito,190,51.0,778
+1086,2022-02-17,1,Produto com defeito,8,73.0,778
+1087,2022-02-17,1,Produto com defeito,166,55.0,778
+1088,2022-02-17,2,Produto com defeito,65,,778
+1089,2022-02-17,1,Produto com defeito,240,66.0,778
+1090,2022-02-17,1,Arrependimento,64,87.0,778
+1091,2022-02-17,1,Produto com defeito,8,30.0,778
+1092,2022-02-17,1,Produto com defeito,41,57.0,778
+1093,2022-02-18,1,Produto com defeito,65,64.0,779
+1094,2022-02-18,1,Produto com defeito,233,51.0,779
+1095,2022-02-19,1,Produto com defeito,64,63.0,780
+1096,2022-02-19,1,Produto com defeito,125,47.0,780
+1097,2022-02-19,1,Produto com defeito,47,65.0,780
+1098,2022-02-19,1,Produto com defeito,7,28.0,780
+1099,2022-02-19,1,Produto com defeito,287,90.0,780
+1100,2022-02-20,1,Não informado,7,55.0,781
+1101,2022-02-20,1,Produto com defeito,4,26.0,781
+1102,2022-02-20,1,Produto com defeito,43,59.0,781
+1103,2022-02-20,1,Produto com defeito,6,63.0,781
+1104,2022-02-20,1,Troca Indisponível,271,56.0,781
+1105,2022-02-20,1,Arrependimento,7,57.0,781
+1106,2022-02-20,1,Produto com defeito,6,51.0,781
+1107,2022-02-20,1,Produto com defeito,7,66.0,781
+1108,2022-02-21,1,Produto com defeito,83,57.0,782
+1109,2022-02-21,1,Produto com defeito,238,57.0,782
+1110,2022-02-21,1,Produto com defeito,64,71.0,782
+1111,2022-02-22,1,Produto com defeito,182,72.0,783
+1112,2022-02-22,1,Produto com defeito,102,60.0,783
+1113,2022-02-22,1,Produto com defeito,163,66.0,783
+1114,2022-02-22,1,Produto com defeito,3,45.0,783
+1115,2022-02-22,1,Produto com defeito,161,94.0,783
+1116,2022-02-23,1,Produto com defeito,64,98.0,784
+1117,2022-02-23,1,Produto com defeito,224,80.0,784
+1118,2022-02-23,1,Produto com defeito,288,118.0,784
+1119,2022-02-23,1,Produto com defeito,64,70.0,784
+1120,2022-02-23,1,Produto com defeito,183,118.0,784
+1121,2022-02-23,1,Arrependimento,64,57.0,784
+1122,2022-02-24,1,Produto com defeito,3,51.0,785
+1123,2022-02-24,1,Produto com defeito,6,64.0,785
+1124,2022-02-24,1,Produto com defeito,156,118.0,785
+1125,2022-02-24,1,Produto com defeito,4,49.0,785
+1126,2022-02-24,1,Produto com defeito,200,62.0,785
+1127,2022-02-24,1,Produto com defeito,91,94.0,785
+1128,2022-02-24,1,Produto com defeito,174,74.0,785
+1129,2022-02-24,1,Produto com defeito,94,105.0,785
+1130,2022-02-24,2,Produto com defeito,104,57.0,785
+1131,2022-02-24,1,Produto com defeito,255,89.0,785
+1132,2022-02-25,1,Produto com defeito,69,75.0,786
+1133,2022-02-25,1,Produto com defeito,266,57.0,786
+1134,2022-02-25,1,Produto com defeito,3,76.0,786
+1135,2022-02-26,1,Produto com defeito,12,65.0,787
+1136,2022-02-26,1,Produto com defeito,3,49.0,787
+1137,2022-02-26,1,Produto com defeito,33,57.0,787
+1138,2022-02-26,1,Produto com defeito,260,76.0,787
+1139,2022-02-27,1,Troca Indisponível,156,112.0,788
+1140,2022-02-27,1,Produto com defeito,104,63.0,788
+1141,2022-02-27,1,Produto com defeito,58,58.0,788
+1142,2022-02-27,1,Produto com defeito,8,47.0,788
+1143,2022-02-27,1,Produto com defeito,116,57.0,788
+1144,2022-02-27,1,Arrependimento,4,63.0,788
+1145,2022-02-27,1,Produto com defeito,3,90.0,788
+1146,2022-02-27,1,Produto com defeito,8,98.0,788
+1147,2022-02-27,1,Produto com defeito,152,62.0,788
+1148,2022-02-28,1,Produto com defeito,230,62.0,789
+1149,2022-02-28,1,Produto com defeito,278,62.0,789
+1150,2022-02-28,1,Produto com defeito,172,73.0,789
+1151,2022-02-28,1,Produto com defeito,78,45.0,789
+1152,2022-02-28,1,Troca Indisponível,227,77.0,789
+1153,2022-02-28,1,Produto com defeito,64,70.0,789
+1154,2022-03-01,2,Produto com defeito,142,57.0,790
+1155,2022-03-01,1,Produto com defeito,26,95.0,790
+1156,2022-03-01,1,Produto com defeito,7,122.0,790
+1157,2022-03-01,1,Produto com defeito,3,53.0,790
+1158,2022-03-01,1,Produto com defeito,292,47.0,790
+1159,2022-03-01,1,Produto com defeito,118,64.0,790
+1160,2022-03-01,1,Produto com defeito,37,76.0,790
+1161,2022-03-01,1,Produto com defeito,145,51.0,790
+1162,2022-03-01,1,Produto com defeito,255,101.0,790
+1163,2022-03-01,1,Produto com defeito,41,66.0,790
+1164,2022-03-02,1,Produto com defeito,57,66.0,791
+1165,2022-03-02,1,Produto com defeito,7,63.0,791
+1166,2022-03-02,1,Produto com defeito,282,51.0,791
+1167,2022-03-02,1,Produto com defeito,292,124.0,791
+1168,2022-03-03,1,Produto com defeito,72,53.0,792
+1169,2022-03-03,1,Produto com defeito,4,49.0,792
+1170,2022-03-03,1,Arrependimento,7,63.0,792
+1171,2022-03-03,1,Produto com defeito,29,80.0,792
+1172,2022-03-03,1,Arrependimento,7,39.0,792
+1173,2022-03-03,1,Produto com defeito,3,72.0,792
+1174,2022-03-04,1,Produto com defeito,10,45.0,793
+1175,2022-03-04,1,Produto com defeito,101,60.0,793
+1176,2022-03-04,1,Produto com defeito,161,63.0,793
+1177,2022-03-04,1,Produto com defeito,256,63.0,793
+1178,2022-03-04,1,Produto com defeito,170,88.0,793
+1179,2022-03-05,1,Arrependimento,4,28.0,794
+1180,2022-03-05,1,Produto com defeito,12,57.0,794
+1181,2022-03-05,1,Produto com defeito,183,71.0,794
+1182,2022-03-05,1,Produto com defeito,64,72.0,794
+1183,2022-03-06,1,Produto com defeito,86,64.0,795
+1184,2022-03-06,1,Produto com defeito,207,73.0,795
+1185,2022-03-07,1,Arrependimento,4,72.0,796
+1186,2022-03-07,1,Produto com defeito,3,100.0,796
+1187,2022-03-07,1,Produto com defeito,64,95.0,796
+1188,2022-03-07,1,Produto com defeito,3,93.0,796
+1189,2022-03-07,1,Troca Indisponível,8,119.0,796
+1190,2022-03-07,1,Produto com defeito,72,55.0,796
+1191,2022-03-08,1,Produto com defeito,64,87.0,797
+1192,2022-03-08,1,Produto com defeito,45,58.0,797
+1193,2022-03-08,1,Produto com defeito,282,53.0,797
+1194,2022-03-08,1,Produto com defeito,217,28.0,797
+1195,2022-03-08,1,Produto com defeito,257,,797
+1196,2022-03-08,1,Produto com defeito,7,46.0,797
+1197,2022-03-09,1,Produto com defeito,197,38.0,798
+1198,2022-03-09,1,Produto com defeito,226,102.0,798
+1199,2022-03-09,1,Não informado,7,55.0,798
+1200,2022-03-09,1,Produto com defeito,3,63.0,798
+1201,2022-03-09,1,Produto com defeito,63,65.0,798
+1202,2022-03-09,1,Produto com defeito,180,73.0,798
+1203,2022-03-10,1,Produto com defeito,65,62.0,799
+1204,2022-03-10,1,Produto com defeito,3,63.0,799
+1205,2022-03-11,1,Produto com defeito,3,62.0,800
+1206,2022-03-11,1,Produto com defeito,217,66.0,800
+1207,2022-03-11,1,Produto com defeito,260,55.0,800
+1208,2022-03-11,1,Produto com defeito,154,50.0,800
+1209,2022-03-12,1,Produto com defeito,3,57.0,801
+1210,2022-03-12,1,Produto com defeito,139,60.0,801
+1211,2022-03-12,1,Produto com defeito,73,54.0,801
+1212,2022-03-12,1,Não informado,64,45.0,801
+1213,2022-03-12,1,Produto com defeito,4,41.0,801
+1214,2022-03-13,1,Troca Indisponível,118,77.0,802
+1215,2022-03-13,1,Produto com defeito,8,50.0,802
+1216,2022-03-13,2,Produto com defeito,181,76.0,802
+1217,2022-03-13,1,Produto com defeito,3,38.0,802
+1218,2022-03-13,1,Produto com defeito,12,31.0,802
+1219,2022-03-14,1,Troca Indisponível,115,60.0,803
+1220,2022-03-14,1,Produto com defeito,6,57.0,803
+1221,2022-03-14,1,Produto com defeito,64,47.0,803
+1222,2022-03-14,1,Produto com defeito,271,51.0,803
+1223,2022-03-14,1,Produto com defeito,281,46.0,803
+1224,2022-03-15,1,Produto com defeito,57,53.0,804
+1225,2022-03-15,1,Produto com defeito,83,76.0,804
+1226,2022-03-16,1,Produto com defeito,7,91.0,805
+1227,2022-03-16,1,Produto com defeito,8,58.0,805
+1228,2022-03-16,1,Produto com defeito,265,52.0,805
+1229,2022-03-16,1,Produto com defeito,157,108.0,805
+1230,2022-03-16,1,Troca Indisponível,227,68.0,805
+1231,2022-03-16,1,Produto com defeito,293,65.0,805
+1232,2022-03-17,1,Arrependimento,4,76.0,806
+1233,2022-03-17,1,Produto com defeito,31,95.0,806
+1234,2022-03-17,1,Produto com defeito,225,55.0,806
+1235,2022-03-17,1,Produto com defeito,207,50.0,806
+1236,2022-03-18,1,Produto com defeito,34,42.0,807
+1237,2022-03-18,1,Produto com defeito,197,47.0,807
+1238,2022-03-18,1,Produto com defeito,3,82.0,807
+1239,2022-03-18,1,Produto com defeito,51,97.0,807
+1240,2022-03-18,1,Produto com defeito,238,57.0,807
+1241,2022-03-18,1,Produto com defeito,6,58.0,807
+1242,2022-03-18,1,Produto com defeito,104,58.0,807
+1243,2022-03-18,1,Produto com defeito,3,45.0,807
+1244,2022-03-19,1,Arrependimento,7,63.0,808
+1245,2022-03-19,1,Produto com defeito,7,57.0,808
+1246,2022-03-19,1,Produto com defeito,245,62.0,808
+1247,2022-03-19,1,Produto com defeito,292,118.0,808
+1248,2022-03-20,1,Produto com defeito,273,76.0,809
+1249,2022-03-20,1,Produto com defeito,126,87.0,809
+1250,2022-03-20,1,Produto com defeito,288,,809
+1251,2022-03-20,1,Produto com defeito,234,41.0,809
+1252,2022-03-20,1,Produto com defeito,112,75.0,809
+1253,2022-03-20,1,Produto com defeito,151,58.0,809
+1254,2022-03-21,1,Produto com defeito,110,49.0,810
+1255,2022-03-21,1,Produto com defeito,146,67.0,810
+1256,2022-03-21,1,Produto com defeito,64,58.0,810
+1257,2022-03-21,1,Arrependimento,7,63.0,810
+1258,2022-03-21,1,Produto com defeito,110,64.0,810
+1259,2022-03-21,1,Arrependimento,7,59.0,810
+1260,2022-03-21,1,Produto com defeito,239,61.0,810
+1261,2022-03-22,1,Produto com defeito,271,62.0,811
+1262,2022-03-22,1,Não informado,7,58.0,811
+1263,2022-03-22,1,Produto com defeito,90,64.0,811
+1264,2022-03-22,1,Produto com defeito,6,76.0,811
+1265,2022-03-22,1,Produto com defeito,7,66.0,811
+1266,2022-03-23,1,Produto com defeito,277,57.0,812
+1267,2022-03-23,1,Produto com defeito,186,88.0,812
+1268,2022-03-23,1,Produto com defeito,153,73.0,812
+1269,2022-03-24,1,Produto com defeito,6,57.0,813
+1270,2022-03-25,1,Arrependimento,7,51.0,814
+1271,2022-03-25,1,Produto com defeito,259,55.0,814
+1272,2022-03-25,1,Produto com defeito,159,51.0,814
+1273,2022-03-25,1,Produto com defeito,8,57.0,814
+1274,2022-03-25,1,Produto com defeito,207,58.0,814
+1275,2022-03-26,1,Produto com defeito,172,64.0,815
+1276,2022-03-26,1,Produto com defeito,3,116.0,815
+1277,2022-03-26,1,Produto com defeito,16,72.0,815
+1278,2022-03-26,1,Produto com defeito,133,66.0,815
+1279,2022-03-27,1,Produto com defeito,49,45.0,816
+1280,2022-03-27,1,Produto com defeito,65,72.0,816
+1281,2022-03-27,1,Produto com defeito,181,57.0,816
+1282,2022-03-27,1,Troca Indisponível,218,102.0,816
+1283,2022-03-27,1,Produto com defeito,4,57.0,816
+1284,2022-03-27,1,Produto com defeito,9,65.0,816
+1285,2022-03-27,1,Produto com defeito,164,55.0,816
+1286,2022-03-28,1,Arrependimento,7,53.0,817
+1287,2022-03-28,1,Produto com defeito,186,55.0,817
+1288,2022-03-28,1,Produto com defeito,8,65.0,817
+1289,2022-03-28,1,Produto com defeito,256,29.0,817
+1290,2022-03-28,1,Produto com defeito,189,72.0,817
+1291,2022-03-28,1,Produto com defeito,28,97.0,817
+1292,2022-03-28,1,Produto com defeito,65,119.0,817
+1293,2022-03-28,1,Produto com defeito,4,72.0,817
+1294,2022-03-29,1,Não informado,4,64.0,818
+1295,2022-03-29,1,Produto com defeito,261,118.0,818
+1296,2022-03-29,1,Arrependimento,7,63.0,818
+1297,2022-03-29,1,Produto com defeito,136,118.0,818
+1298,2022-03-29,1,Produto com defeito,161,76.0,818
+1299,2022-03-29,1,Produto com defeito,52,64.0,818
+1300,2022-03-29,1,Produto com defeito,185,55.0,818
+1301,2022-03-29,1,Produto com defeito,4,79.0,818
+1302,2022-03-30,1,Produto com defeito,8,45.0,819
+1303,2022-03-30,1,Arrependimento,4,117.0,819
+1304,2022-03-30,1,Produto com defeito,6,66.0,819
+1305,2022-03-30,1,Produto com defeito,32,65.0,819
+1306,2022-03-30,1,Arrependimento,64,47.0,819
+1307,2022-03-31,1,Produto com defeito,272,40.0,820
+1308,2022-03-31,1,Produto com defeito,64,77.0,820
+1309,2022-03-31,1,Produto com defeito,114,63.0,820
+1310,2022-03-31,1,Produto com defeito,110,76.0,820
+1311,2022-03-31,1,Produto com defeito,288,77.0,820
+1312,2022-04-01,1,Produto com defeito,226,53.0,821
+1313,2022-04-01,1,Produto com defeito,8,28.0,821
+1314,2022-04-01,1,Produto com defeito,133,71.0,821
+1315,2022-04-01,1,Produto com defeito,215,56.0,821
+1316,2022-04-01,1,Produto com defeito,8,63.0,821
+1317,2022-04-01,1,Produto com defeito,64,43.0,821
+1318,2022-04-02,1,Produto com defeito,181,64.0,822
+1319,2022-04-02,1,Arrependimento,7,76.0,822
+1320,2022-04-03,1,Produto com defeito,8,57.0,823
+1321,2022-04-03,1,Produto com defeito,4,100.0,823
+1322,2022-04-03,1,Não informado,4,48.0,823
+1323,2022-04-03,1,Produto com defeito,158,112.0,823
+1324,2022-04-03,1,Produto com defeito,64,73.0,823
+1325,2022-04-03,1,Produto com defeito,78,99.0,823
+1326,2022-04-03,1,Produto com defeito,6,76.0,823
+1327,2022-04-03,1,Produto com defeito,57,95.0,823
+1328,2022-04-04,1,Produto com defeito,270,76.0,824
+1329,2022-04-04,1,Produto com defeito,237,58.0,824
+1330,2022-04-04,1,Produto com defeito,266,106.0,824
+1331,2022-04-04,1,Produto com defeito,110,41.0,824
+1332,2022-04-04,1,Produto com defeito,185,57.0,824
+1333,2022-04-04,1,Produto com defeito,3,57.0,824
+1334,2022-04-05,1,Produto com defeito,118,76.0,825
+1335,2022-04-05,1,Produto com defeito,204,70.0,825
+1336,2022-04-05,1,Produto com defeito,216,70.0,825
+1337,2022-04-06,1,Produto com defeito,3,64.0,826
+1338,2022-04-06,1,Produto com defeito,226,42.0,826
+1339,2022-04-06,1,Produto com defeito,99,57.0,826
+1340,2022-04-06,1,Produto com defeito,15,55.0,826
+1341,2022-04-06,2,Produto com defeito,247,72.0,826
+1342,2022-04-06,1,Produto com defeito,114,92.0,826
+1343,2022-04-06,1,Não informado,4,,826
+1344,2022-04-07,1,Produto com defeito,8,55.0,827
+1345,2022-04-07,1,Produto com defeito,220,76.0,827
+1346,2022-04-07,1,Produto com defeito,116,63.0,827
+1347,2022-04-07,1,Produto com defeito,172,51.0,827
+1348,2022-04-07,1,Produto com defeito,14,54.0,827
+1349,2022-04-08,1,Troca Indisponível,245,119.0,828
+1350,2022-04-08,1,Produto com defeito,265,49.0,828
+1351,2022-04-08,1,Produto com defeito,226,53.0,828
+1352,2022-04-08,1,Produto com defeito,56,85.0,828
+1353,2022-04-08,1,Não informado,7,53.0,828
+1354,2022-04-09,1,Produto com defeito,133,64.0,829
+1355,2022-04-09,1,Produto com defeito,7,70.0,829
+1356,2022-04-10,1,Produto com defeito,220,63.0,830
+1357,2022-04-10,1,Produto com defeito,6,64.0,830
+1358,2022-04-10,1,Produto com defeito,28,91.0,830
+1359,2022-04-10,1,Produto com defeito,231,81.0,830
+1360,2022-04-10,1,Produto com defeito,8,94.0,830
+1361,2022-04-10,1,Produto com defeito,213,43.0,830
+1362,2022-04-10,1,Produto com defeito,219,117.0,830
+1363,2022-04-11,1,Produto com defeito,8,65.0,831
+1364,2022-04-11,1,Produto com defeito,3,73.0,831
+1365,2022-04-11,1,Produto com defeito,6,74.0,831
+1366,2022-04-11,1,Produto com defeito,235,45.0,831
+1367,2022-04-11,1,Produto com defeito,76,76.0,831
+1368,2022-04-11,1,Arrependimento,64,39.0,831
+1369,2022-04-11,1,Produto com defeito,224,94.0,831
+1370,2022-04-11,1,Produto com defeito,288,126.0,831
+1371,2022-04-12,1,Produto com defeito,3,51.0,832
+1372,2022-04-12,1,Produto com defeito,3,84.0,832
+1373,2022-04-12,1,Produto com defeito,65,93.0,832
+1374,2022-04-12,1,Produto com defeito,285,57.0,832
+1375,2022-04-12,1,Produto com defeito,293,62.0,832
+1376,2022-04-12,1,Produto com defeito,93,46.0,832
+1377,2022-04-13,1,Produto com defeito,7,57.0,833
+1378,2022-04-13,2,Produto com defeito,184,62.0,833
+1379,2022-04-13,1,Produto com defeito,64,116.0,833
+1380,2022-04-14,1,Produto com defeito,6,113.0,834
+1381,2022-04-14,1,Arrependimento,4,76.0,834
+1382,2022-04-14,1,Produto com defeito,248,53.0,834
+1383,2022-04-14,1,Produto com defeito,216,47.0,834
+1384,2022-04-14,1,Produto com defeito,64,113.0,834
+1385,2022-04-15,1,Produto com defeito,65,87.0,835
+1386,2022-04-15,1,Produto com defeito,153,57.0,835
+1387,2022-04-15,1,Produto com defeito,3,85.0,835
+1388,2022-04-15,1,Troca Indisponível,98,68.0,835
+1389,2022-04-15,1,Produto com defeito,64,76.0,835
+1390,2022-04-16,1,Produto com defeito,91,45.0,836
+1391,2022-04-16,1,Produto com defeito,156,65.0,836
+1392,2022-04-16,1,Produto com defeito,4,61.0,836
+1393,2022-04-16,1,Produto com defeito,280,47.0,836
+1394,2022-04-17,1,Não informado,64,70.0,837
+1395,2022-04-17,1,Produto com defeito,8,102.0,837
+1396,2022-04-17,1,Produto com defeito,4,,837
+1397,2022-04-17,1,Produto com defeito,4,78.0,837
+1398,2022-04-17,1,Produto com defeito,248,128.0,837
+1399,2022-04-18,1,Produto com defeito,91,43.0,838
+1400,2022-04-18,1,Produto com defeito,259,106.0,838
+1401,2022-04-18,1,Troca Indisponível,3,82.0,838
+1402,2022-04-18,1,Arrependimento,7,45.0,838
+1403,2022-04-18,1,Produto com defeito,74,45.0,838
+1404,2022-04-18,1,Produto com defeito,272,54.0,838
+1405,2022-04-19,1,Produto com defeito,178,55.0,839
+1406,2022-04-19,1,Produto com defeito,156,62.0,839
+1407,2022-04-19,1,Produto com defeito,152,63.0,839
+1408,2022-04-19,1,Produto com defeito,221,48.0,839
+1409,2022-04-19,1,Produto com defeito,7,51.0,839
+1410,2022-04-19,1,Produto com defeito,148,88.0,839
+1411,2022-04-20,1,Produto com defeito,6,90.0,840
+1412,2022-04-20,1,Produto com defeito,104,77.0,840
+1413,2022-04-21,1,Produto com defeito,225,112.0,841
+1414,2022-04-21,1,Produto com defeito,116,57.0,841
+1415,2022-04-21,1,Produto com defeito,168,43.0,841
+1416,2022-04-22,1,Produto com defeito,187,63.0,842
+1417,2022-04-22,1,Produto com defeito,146,50.0,842
+1418,2022-04-22,1,Produto com defeito,6,51.0,842
+1419,2022-04-22,1,Produto com defeito,139,86.0,842
+1420,2022-04-23,1,Produto com defeito,153,94.0,843
+1421,2022-04-23,1,Produto com defeito,6,53.0,843
+1422,2022-04-23,1,Troca Indisponível,3,98.0,843
+1423,2022-04-23,1,Produto com defeito,92,76.0,843
+1424,2022-04-23,1,Produto com defeito,108,64.0,843
+1425,2022-04-23,1,Produto com defeito,177,75.0,843
+1426,2022-04-23,1,Produto com defeito,271,47.0,843
+1427,2022-04-23,1,Produto com defeito,60,58.0,843
+1428,2022-04-23,1,Produto com defeito,64,76.0,843
+1429,2022-04-24,1,Produto com defeito,62,64.0,844
+1430,2022-04-24,1,Produto com defeito,236,57.0,844
+1431,2022-04-24,1,Produto com defeito,65,53.0,844
+1432,2022-04-24,1,Produto com defeito,162,38.0,844
+1433,2022-04-24,1,Produto com defeito,3,57.0,844
+1434,2022-04-24,1,Produto com defeito,8,111.0,844
+1435,2022-04-25,1,Produto com defeito,7,66.0,845
+1436,2022-04-25,1,Produto com defeito,263,82.0,845
+1437,2022-04-25,1,Produto com defeito,161,57.0,845
+1438,2022-04-25,1,Produto com defeito,65,94.0,845
+1439,2022-04-25,1,Produto com defeito,147,51.0,845
+1440,2022-04-25,1,Produto com defeito,246,45.0,845
+1441,2022-04-25,1,Produto com defeito,64,58.0,845
+1442,2022-04-25,1,Troca Indisponível,90,109.0,845
+1443,2022-04-26,1,Produto com defeito,8,64.0,846
+1444,2022-04-26,1,Produto com defeito,258,76.0,846
+1445,2022-04-26,1,Produto com defeito,73,62.0,846
+1446,2022-04-26,1,Produto com defeito,3,76.0,846
+1447,2022-04-26,1,Produto com defeito,43,76.0,846
+1448,2022-04-26,1,Troca Indisponível,134,85.0,846
+1449,2022-04-27,1,Produto com defeito,192,76.0,847
+1450,2022-04-27,1,Produto com defeito,8,47.0,847
+1451,2022-04-27,1,Produto com defeito,37,53.0,847
+1452,2022-04-27,1,Produto com defeito,3,47.0,847
+1453,2022-04-27,1,Produto com defeito,6,53.0,847
+1454,2022-04-27,1,Não informado,7,55.0,847
+1455,2022-04-27,1,Produto com defeito,60,71.0,847
+1456,2022-04-28,1,Produto com defeito,65,31.0,848
+1457,2022-04-28,1,Produto com defeito,49,63.0,848
+1458,2022-04-28,1,Produto com defeito,106,32.0,848
+1459,2022-04-28,1,Produto com defeito,231,95.0,848
+1460,2022-04-28,1,Produto com defeito,67,53.0,848
+1461,2022-04-28,1,Produto com defeito,65,76.0,848
+1462,2022-04-28,1,Produto com defeito,192,63.0,848
+1463,2022-04-29,1,Produto com defeito,174,50.0,849
+1464,2022-04-29,1,Produto com defeito,195,124.0,849
+1465,2022-04-29,1,Produto com defeito,8,87.0,849
+1466,2022-04-29,1,Produto com defeito,248,63.0,849
+1467,2022-04-29,1,Produto com defeito,257,31.0,849
+1468,2022-04-30,1,Arrependimento,4,76.0,850
+1469,2022-04-30,1,Produto com defeito,32,53.0,850
+1470,2022-04-30,1,Produto com defeito,103,62.0,850
+1471,2022-04-30,1,Produto com defeito,57,68.0,850
+1472,2022-04-30,1,Produto com defeito,213,61.0,850
+1473,2022-04-30,1,Produto com defeito,116,76.0,850
+1474,2022-05-01,1,Produto com defeito,191,66.0,851
+1475,2022-05-01,1,Produto com defeito,104,53.0,851
+1476,2022-05-01,1,Produto com defeito,45,41.0,851
+1477,2022-05-01,1,Produto com defeito,107,45.0,851
+1478,2022-05-02,1,Produto com defeito,131,55.0,852
+1479,2022-05-02,1,Produto com defeito,160,57.0,852
+1480,2022-05-02,1,Produto com defeito,285,63.0,852
+1481,2022-05-02,1,Produto com defeito,158,76.0,852
+1482,2022-05-03,1,Produto com defeito,285,47.0,853
+1483,2022-05-04,1,Produto com defeito,7,46.0,854
+1484,2022-05-04,1,Arrependimento,64,119.0,854
+1485,2022-05-04,1,Produto com defeito,12,70.0,854
+1486,2022-05-04,1,Produto com defeito,122,58.0,854
+1487,2022-05-04,1,Produto com defeito,8,52.0,854
+1488,2022-05-05,1,Produto com defeito,3,116.0,855
+1489,2022-05-05,1,Produto com defeito,104,76.0,855
+1490,2022-05-05,1,Produto com defeito,3,116.0,855
+1491,2022-05-05,1,Troca Indisponível,38,72.0,855
+1492,2022-05-05,1,Produto com defeito,158,50.0,855
+1493,2022-05-05,1,Não informado,64,76.0,855
+1494,2022-05-05,1,Não informado,4,88.0,855
+1495,2022-05-06,1,Produto com defeito,35,53.0,856
+1496,2022-05-06,1,Produto com defeito,6,57.0,856
+1497,2022-05-06,1,Produto com defeito,29,75.0,856
+1498,2022-05-06,1,Produto com defeito,170,66.0,856
+1499,2022-05-06,1,Produto com defeito,119,64.0,856
+1500,2022-05-06,1,Produto com defeito,61,63.0,856
+1501,2022-05-06,1,Produto com defeito,8,63.0,856
+1502,2022-05-06,1,Produto com defeito,16,76.0,856
+1503,2022-05-07,1,Produto com defeito,4,69.0,857
+1504,2022-05-07,1,Produto com defeito,5,58.0,857
+1505,2022-05-07,1,Produto com defeito,144,55.0,857
+1506,2022-05-08,1,Produto com defeito,283,119.0,858
+1507,2022-05-08,1,Produto com defeito,96,65.0,858
+1508,2022-05-08,1,Produto com defeito,155,72.0,858
+1509,2022-05-08,1,Produto com defeito,218,95.0,858
+1510,2022-05-09,1,Produto com defeito,170,94.0,859
+1511,2022-05-09,1,Produto com defeito,194,64.0,859
+1512,2022-05-09,1,Produto com defeito,212,51.0,859
+1513,2022-05-09,1,Produto com defeito,3,29.0,859
+1514,2022-05-09,1,Produto com defeito,152,76.0,859
+1515,2022-05-09,1,Produto com defeito,130,63.0,859
+1516,2022-05-09,1,Produto com defeito,3,65.0,859
+1517,2022-05-10,1,Produto com defeito,199,69.0,860
+1518,2022-05-10,1,Não informado,64,30.0,860
+1519,2022-05-10,1,Produto com defeito,288,76.0,860
+1520,2022-05-10,1,Produto com defeito,269,62.0,860
+1521,2022-05-10,1,Produto com defeito,260,65.0,860
+1522,2022-05-10,1,Arrependimento,4,53.0,860
+1523,2022-05-11,1,Produto com defeito,38,72.0,861
+1524,2022-05-11,1,Produto com defeito,113,76.0,861
+1525,2022-05-11,1,Produto com defeito,48,73.0,861
+1526,2022-05-11,1,Produto com defeito,238,50.0,861
+1527,2022-05-12,1,Produto com defeito,3,55.0,862
+1528,2022-05-12,1,Produto com defeito,3,56.0,862
+1529,2022-05-12,1,Produto com defeito,23,45.0,862
+1530,2022-05-12,1,Produto com defeito,246,46.0,862
+1531,2022-05-12,1,Produto com defeito,4,41.0,862
+1532,2022-05-12,1,Produto com defeito,59,67.0,862
+1533,2022-05-13,1,Produto com defeito,6,64.0,863
+1534,2022-05-14,1,Produto com defeito,8,66.0,864
+1535,2022-05-14,1,Produto com defeito,50,47.0,864
+1536,2022-05-14,1,Produto com defeito,65,116.0,864
+1537,2022-05-14,1,Produto com defeito,192,66.0,864
+1538,2022-05-14,1,Produto com defeito,224,73.0,864
+1539,2022-05-14,1,Não informado,4,71.0,864
+1540,2022-05-14,1,Produto com defeito,3,57.0,864
+1541,2022-05-15,1,Produto com defeito,4,76.0,865
+1542,2022-05-15,1,Produto com defeito,138,68.0,865
+1543,2022-05-15,1,Produto com defeito,6,55.0,865
+1544,2022-05-15,1,Troca Indisponível,74,112.0,865
+1545,2022-05-15,1,Não informado,7,66.0,865
+1546,2022-05-15,1,Produto com defeito,3,55.0,865
+1547,2022-05-16,1,Produto com defeito,3,103.0,866
+1548,2022-05-16,1,Produto com defeito,97,76.0,866
+1549,2022-05-16,1,Produto com defeito,78,65.0,866
+1550,2022-05-16,1,Produto com defeito,76,75.0,866
+1551,2022-05-16,1,Produto com defeito,70,55.0,866
+1552,2022-05-16,1,Não informado,4,88.0,866
+1553,2022-05-16,1,Produto com defeito,136,85.0,866
+1554,2022-05-17,1,Produto com defeito,8,62.0,867
+1555,2022-05-17,1,Produto com defeito,36,57.0,867
+1556,2022-05-17,1,Produto com defeito,127,64.0,867
+1557,2022-05-17,1,Produto com defeito,10,127.0,867
+1558,2022-05-17,1,Produto com defeito,33,55.0,867
+1559,2022-05-18,1,Produto com defeito,226,73.0,868
+1560,2022-05-19,1,Produto com defeito,92,76.0,869
+1561,2022-05-19,1,Produto com defeito,162,72.0,869
+1562,2022-05-19,1,Produto com defeito,218,55.0,869
+1563,2022-05-19,1,Produto com defeito,260,44.0,869
+1564,2022-05-20,1,Produto com defeito,65,91.0,870
+1565,2022-05-20,1,Produto com defeito,54,59.0,870
+1566,2022-05-20,1,Produto com defeito,174,101.0,870
+1567,2022-05-20,1,Produto com defeito,217,98.0,870
+1568,2022-05-20,1,Produto com defeito,31,84.0,870
+1569,2022-05-21,1,Produto com defeito,292,31.0,871
+1570,2022-05-21,1,Produto com defeito,223,95.0,871
+1571,2022-05-21,1,Produto com defeito,223,98.0,871
+1572,2022-05-21,1,Produto com defeito,207,65.0,871
+1573,2022-05-21,1,Produto com defeito,121,55.0,871
+1574,2022-05-21,1,Produto com defeito,8,88.0,871
+1575,2022-05-22,1,Produto com defeito,55,55.0,872
+1576,2022-05-22,1,Arrependimento,7,62.0,872
+1577,2022-05-22,1,Produto com defeito,6,88.0,872
+1578,2022-05-22,1,Produto com defeito,8,53.0,872
+1579,2022-05-23,1,Não informado,4,28.0,873
+1580,2022-05-23,1,Produto com defeito,48,46.0,873
+1581,2022-05-23,1,Produto com defeito,60,92.0,873
+1582,2022-05-23,1,Produto com defeito,8,54.0,873
+1583,2022-05-23,1,Produto com defeito,263,125.0,873
+1584,2022-05-24,1,Troca Indisponível,8,80.0,874
+1585,2022-05-24,1,Produto com defeito,248,29.0,874
+1586,2022-05-24,1,Produto com defeito,64,63.0,874
+1587,2022-05-24,1,Produto com defeito,81,59.0,874
+1588,2022-05-24,1,Produto com defeito,216,73.0,874
+1589,2022-05-24,1,Produto com defeito,275,89.0,874
+1590,2022-05-24,1,Produto com defeito,6,110.0,874
+1591,2022-05-25,1,Produto com defeito,233,124.0,875
+1592,2022-05-25,1,Produto com defeito,6,75.0,875
+1593,2022-05-25,1,Produto com defeito,278,53.0,875
+1594,2022-05-25,1,Troca Indisponível,3,72.0,875
+1595,2022-05-25,1,Não informado,7,85.0,875
+1596,2022-05-25,1,Produto com defeito,241,99.0,875
+1597,2022-05-26,1,Produto com defeito,35,63.0,876
+1598,2022-05-26,1,Arrependimento,64,63.0,876
+1599,2022-05-26,1,Produto com defeito,6,62.0,876
+1600,2022-05-26,1,Produto com defeito,19,70.0,876
+1601,2022-05-26,1,Produto com defeito,57,45.0,876
+1602,2022-05-26,1,Produto com defeito,8,64.0,876
+1603,2022-05-26,1,Troca Indisponível,3,112.0,876
+1604,2022-05-26,1,Produto com defeito,201,51.0,876
+1605,2022-05-27,1,Produto com defeito,176,55.0,877
+1606,2022-05-27,1,Produto com defeito,290,63.0,877
+1607,2022-05-27,1,Produto com defeito,34,58.0,877
+1608,2022-05-27,1,Produto com defeito,37,56.0,877
+1609,2022-05-28,1,Troca Indisponível,77,98.0,878
+1610,2022-05-28,1,Produto com defeito,246,57.0,878
+1611,2022-05-28,1,Produto com defeito,4,26.0,878
+1612,2022-05-28,1,Arrependimento,7,49.0,878
+1613,2022-05-28,1,Produto com defeito,8,64.0,878
+1614,2022-05-28,1,Produto com defeito,133,77.0,878
+1615,2022-05-28,1,Produto com defeito,65,47.0,878
+1616,2022-05-29,1,Produto com defeito,4,29.0,879
+1617,2022-05-29,1,Produto com defeito,6,55.0,879
+1618,2022-05-29,1,Não informado,64,55.0,879
+1619,2022-05-29,1,Produto com defeito,68,64.0,879
+1620,2022-05-29,1,Produto com defeito,32,34.0,879
+1621,2022-05-29,1,Produto com defeito,206,80.0,879
+1622,2022-05-29,1,Produto com defeito,8,62.0,879
+1623,2022-05-29,1,Produto com defeito,152,66.0,879
+1624,2022-05-30,1,Produto com defeito,128,45.0,880
+1625,2022-05-30,1,Produto com defeito,4,47.0,880
+1626,2022-05-30,1,Produto com defeito,4,58.0,880
+1627,2022-05-30,1,Produto com defeito,37,62.0,880
+1628,2022-05-30,1,Arrependimento,4,76.0,880
+1629,2022-05-30,1,Produto com defeito,62,,880
+1630,2022-05-30,1,Produto com defeito,165,64.0,880
+1631,2022-05-30,1,Produto com defeito,242,76.0,880
+1632,2022-05-30,1,Produto com defeito,8,65.0,880
+1633,2022-05-30,1,Produto com defeito,21,101.0,880
+1634,2022-05-30,1,Produto com defeito,88,51.0,880
+1635,2022-05-31,1,Produto com defeito,46,63.0,881
+1636,2022-05-31,1,Produto com defeito,93,41.0,881
+1637,2022-05-31,1,Não informado,4,95.0,881
+1638,2022-05-31,1,Produto com defeito,230,73.0,881
+1639,2022-05-31,1,Produto com defeito,120,127.0,881
+1640,2022-05-31,1,Arrependimento,4,94.0,881
+1641,2022-05-31,1,Arrependimento,4,86.0,881
+1642,2022-05-31,1,Produto com defeito,277,57.0,881
+1643,2022-06-01,1,Produto com defeito,65,101.0,882
+1644,2022-06-01,1,Arrependimento,4,31.0,882
+1645,2022-06-01,1,Produto com defeito,65,69.0,882
+1646,2022-06-02,1,Produto com defeito,8,109.0,883
+1647,2022-06-02,1,Produto com defeito,143,57.0,883
+1648,2022-06-03,1,Produto com defeito,65,58.0,884
+1649,2022-06-03,1,Produto com defeito,222,57.0,884
+1650,2022-06-03,1,Produto com defeito,155,58.0,884
+1651,2022-06-03,1,Produto com defeito,3,62.0,884
+1652,2022-06-03,1,Produto com defeito,7,45.0,884
+1653,2022-06-03,1,Produto com defeito,8,85.0,884
+1654,2022-06-03,1,Arrependimento,64,65.0,884
+1655,2022-06-04,1,Produto com defeito,65,75.0,885
+1656,2022-06-05,1,Produto com defeito,3,64.0,886
+1657,2022-06-05,1,Produto com defeito,3,57.0,886
+1658,2022-06-05,1,Produto com defeito,71,55.0,886
+1659,2022-06-06,1,Arrependimento,64,119.0,887
+1660,2022-06-06,1,Produto com defeito,58,66.0,887
+1661,2022-06-06,1,Produto com defeito,243,72.0,887
+1662,2022-06-06,1,Produto com defeito,122,51.0,887
+1663,2022-06-06,1,Produto com defeito,102,41.0,887
+1664,2022-06-06,1,Produto com defeito,64,73.0,887
+1665,2022-06-07,1,Produto com defeito,65,80.0,888
+1666,2022-06-07,1,Produto com defeito,205,70.0,888
+1667,2022-06-07,1,Produto com defeito,252,92.0,888
+1668,2022-06-07,1,Produto com defeito,200,38.0,888
+1669,2022-06-07,1,Produto com defeito,271,82.0,888
+1670,2022-06-07,1,Produto com defeito,245,62.0,888
+1671,2022-06-07,1,Produto com defeito,8,66.0,888
+1672,2022-06-07,1,Produto com defeito,90,112.0,888
+1673,2022-06-07,1,Arrependimento,7,38.0,888
+1674,2022-06-07,1,Produto com defeito,107,82.0,888
+1675,2022-06-07,1,Arrependimento,64,65.0,888
+1676,2022-06-07,1,Produto com defeito,4,58.0,888
+1677,2022-06-08,1,Produto com defeito,258,42.0,889
+1678,2022-06-08,1,Produto com defeito,225,65.0,889
+1679,2022-06-08,1,Produto com defeito,64,41.0,889
+1680,2022-06-08,1,Produto com defeito,269,126.0,889
+1681,2022-06-08,1,Produto com defeito,271,,889
+1682,2022-06-08,1,Produto com defeito,99,57.0,889
+1683,2022-06-08,1,Produto com defeito,8,66.0,889
+1684,2022-06-09,1,Produto com defeito,8,62.0,890
+1685,2022-06-09,1,Produto com defeito,79,95.0,890
+1686,2022-06-09,1,Produto com defeito,83,63.0,890
+1687,2022-06-09,1,Produto com defeito,3,63.0,890
+1688,2022-06-09,1,Produto com defeito,262,40.0,890
+1689,2022-06-09,1,Produto com defeito,57,91.0,890
+1690,2022-06-10,1,Não informado,4,75.0,891
+1691,2022-06-10,1,Arrependimento,64,57.0,891
+1692,2022-06-10,1,Produto com defeito,256,61.0,891
+1693,2022-06-10,1,Produto com defeito,124,57.0,891
+1694,2022-06-11,1,Produto com defeito,12,45.0,892
+1695,2022-06-11,1,Não informado,7,72.0,892
+1696,2022-06-11,1,Produto com defeito,174,66.0,892
+1697,2022-06-11,1,Produto com defeito,238,66.0,892
+1698,2022-06-11,1,Produto com defeito,8,47.0,892
+1699,2022-06-11,1,Produto com defeito,6,86.0,892
+1700,2022-06-12,1,Produto com defeito,3,62.0,893
+1701,2022-06-12,1,Produto com defeito,144,55.0,893
+1702,2022-06-12,1,Produto com defeito,4,47.0,893
+1703,2022-06-12,1,Produto com defeito,8,65.0,893
+1704,2022-06-12,1,Produto com defeito,168,57.0,893
+1705,2022-06-13,1,Arrependimento,64,64.0,894
+1706,2022-06-13,1,Produto com defeito,195,119.0,894
+1707,2022-06-13,1,Produto com defeito,156,61.0,894
+1708,2022-06-13,1,Arrependimento,7,55.0,894
+1709,2022-06-13,1,Produto com defeito,270,53.0,894
+1710,2022-06-14,1,Produto com defeito,280,65.0,895
+1711,2022-06-14,1,Produto com defeito,109,80.0,895
+1712,2022-06-14,1,Produto com defeito,134,56.0,895
+1713,2022-06-14,1,Produto com defeito,51,63.0,895
+1714,2022-06-14,1,Arrependimento,64,100.0,895
+1715,2022-06-14,1,Produto com defeito,143,55.0,895
+1716,2022-06-14,1,Não informado,4,57.0,895
+1717,2022-06-15,1,Não informado,7,72.0,896
+1718,2022-06-15,1,Produto com defeito,141,64.0,896
+1719,2022-06-15,1,Produto com defeito,3,47.0,896
+1720,2022-06-15,1,Produto com defeito,278,118.0,896
+1721,2022-06-15,1,Arrependimento,64,57.0,896
+1722,2022-06-15,1,Produto com defeito,180,66.0,896
+1723,2022-06-15,1,Produto com defeito,250,76.0,896
+1724,2022-06-15,1,Produto com defeito,134,62.0,896
+1725,2022-06-16,1,Produto com defeito,224,87.0,897
+1726,2022-06-16,1,Produto com defeito,220,95.0,897
+1727,2022-06-16,1,Produto com defeito,24,76.0,897
+1728,2022-06-16,1,Produto com defeito,5,45.0,897
+1729,2022-06-16,1,Produto com defeito,164,75.0,897
+1730,2022-06-17,1,Produto com defeito,207,28.0,898
+1731,2022-06-17,1,Produto com defeito,42,109.0,898
+1732,2022-06-17,1,Produto com defeito,114,68.0,898
+1733,2022-06-17,1,Produto com defeito,6,63.0,898
+1734,2022-06-17,1,Produto com defeito,65,95.0,898
+1735,2022-06-17,1,Produto com defeito,55,38.0,898
+1736,2022-06-17,1,Produto com defeito,221,114.0,898
+1737,2022-06-18,1,Produto com defeito,8,95.0,899
+1738,2022-06-19,1,Produto com defeito,226,42.0,900
+1739,2022-06-19,1,Produto com defeito,220,80.0,900
+1740,2022-06-19,1,Produto com defeito,3,88.0,900
+1741,2022-06-19,1,Produto com defeito,72,126.0,900
+1742,2022-06-20,1,Produto com defeito,64,63.0,901
+1743,2022-06-20,1,Produto com defeito,65,45.0,901
+1744,2022-06-20,1,Produto com defeito,112,115.0,901
+1745,2022-06-20,1,Produto com defeito,88,29.0,901
+1746,2022-06-21,1,Produto com defeito,65,64.0,902
+1747,2022-06-21,1,Produto com defeito,189,83.0,902
+1748,2022-06-21,1,Produto com defeito,64,77.0,902
+1749,2022-06-21,1,Produto com defeito,3,73.0,902
+1750,2022-06-21,1,Produto com defeito,106,80.0,902
+1751,2022-06-21,1,Produto com defeito,114,57.0,902
+1752,2022-06-21,1,Produto com defeito,261,64.0,902
+1753,2022-06-21,1,Produto com defeito,153,57.0,902
+1754,2022-06-22,1,Produto com defeito,109,60.0,903
+1755,2022-06-22,1,Produto com defeito,268,66.0,903
+1756,2022-06-22,1,Produto com defeito,197,47.0,903
+1757,2022-06-22,1,Produto com defeito,208,64.0,903
+1758,2022-06-22,1,Produto com defeito,106,119.0,903
+1759,2022-06-22,1,Produto com defeito,3,85.0,903
+1760,2022-06-22,1,Arrependimento,7,49.0,903
+1761,2022-06-22,1,Produto com defeito,6,57.0,903
+1762,2022-06-22,1,Produto com defeito,277,86.0,903
+1763,2022-06-23,1,Produto com defeito,8,63.0,904
+1764,2022-06-23,1,Produto com defeito,60,70.0,904
+1765,2022-06-23,1,Produto com defeito,156,89.0,904
+1766,2022-06-23,1,Produto com defeito,8,126.0,904
+1767,2022-06-24,1,Produto com defeito,3,45.0,905
+1768,2022-06-24,1,Produto com defeito,170,76.0,905
+1769,2022-06-24,1,Arrependimento,64,66.0,905
+1770,2022-06-24,1,Produto com defeito,67,88.0,905
+1771,2022-06-24,1,Produto com defeito,4,124.0,905
+1772,2022-06-24,1,Produto com defeito,34,61.0,905
+1773,2022-06-25,1,Produto com defeito,45,72.0,906
+1774,2022-06-25,1,Produto com defeito,176,72.0,906
+1775,2022-06-25,1,Produto com defeito,206,57.0,906
+1776,2022-06-25,1,Produto com defeito,55,47.0,906
+1777,2022-06-25,1,Produto com defeito,3,57.0,906
+1778,2022-06-25,1,Produto com defeito,50,62.0,906
+1779,2022-06-25,1,Produto com defeito,104,94.0,906
+1780,2022-06-25,1,Produto com defeito,127,70.0,906
+1781,2022-06-26,1,Produto com defeito,7,102.0,907
+1782,2022-06-26,1,Produto com defeito,114,57.0,907
+1783,2022-06-26,1,Produto com defeito,71,47.0,907
+1784,2022-06-26,1,Produto com defeito,3,58.0,907
+1785,2022-06-27,1,Produto com defeito,144,62.0,908
+1786,2022-06-27,1,Produto com defeito,76,65.0,908
+1787,2022-06-27,1,Arrependimento,7,64.0,908
+1788,2022-06-28,1,Produto com defeito,118,55.0,909
+1789,2022-06-28,1,Produto com defeito,3,76.0,909
+1790,2022-06-28,1,Produto com defeito,8,108.0,909
+1791,2022-06-28,1,Produto com defeito,278,40.0,909
+1792,2022-06-28,2,Produto com defeito,219,63.0,909
+1793,2022-06-28,1,Produto com defeito,243,93.0,909
+1794,2022-06-28,1,Arrependimento,4,104.0,909
+1795,2022-06-28,1,Produto com defeito,3,33.0,909
+1796,2022-06-28,1,Produto com defeito,58,57.0,909
+1797,2022-06-28,1,Produto com defeito,24,88.0,909
+1798,2022-06-29,1,Produto com defeito,28,42.0,910
+1799,2022-06-29,1,Produto com defeito,108,108.0,910
+1800,2022-06-29,1,Produto com defeito,57,57.0,910
+1801,2022-06-29,1,Produto com defeito,3,45.0,910
+1802,2022-06-29,1,Produto com defeito,7,50.0,910
+1803,2022-06-29,1,Arrependimento,4,57.0,910
+1804,2022-06-30,1,Produto com defeito,14,100.0,911
+1805,2022-06-30,1,Produto com defeito,123,57.0,911
+1806,2022-06-30,1,Produto com defeito,232,57.0,911
+1807,2022-06-30,1,Produto com defeito,244,72.0,911
+1808,2022-06-30,1,Produto com defeito,217,57.0,911
